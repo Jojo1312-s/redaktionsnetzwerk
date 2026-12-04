@@ -1,6 +1,6 @@
 # Entwicklungsstatus – Redaktionsnetzwerk
 
-**Version:** 1.2  
+**Version:** 1.3  
 **Stand:** 04.12.2026  
 **Status:** Konzeptdokumentation vorhanden; Konzeptbereinigung und -fertigstellung laufen. Technische Umsetzung im Repository nicht nachgewiesen.
 
@@ -32,7 +32,7 @@ Der Repository-Stand dieses Bereinigungsbranches enthält die folgenden Konzept-
 |---|---|
 | Projektgrundlage.md | Version 1.1; Projektziel, Grundlagen und Struktur |
 | Redaktionshandbuch.md | Version 1.2; Profile und redaktionelle Zusammenarbeit |
-| Plattformhandbuch.md | Version 1.1; gemeinsame Plattformregeln |
+| Plattformhandbuch.md | Version 1.2; gemeinsame Plattformregeln |
 | Technische-Architektur.md | Version 1.2; geplante technische Architektur |
 | Betriebs-und-Sicherheitskonzept.md | Version 1.2; Betrieb, Kontrolle und Sicherheit |
 | Plattformmodule/Telegram.md | Version 1.2; Grundkonzept dokumentiert, technische Prüfung offen |
@@ -74,4 +74,5 @@ Die folgenden Punkte werden im jeweils genannten Handbuch konkretisiert. Ihre Au
 |---|---|---|
 | 1.0 | 04.11.2026 | Erstfassung des Entwicklungsstatus |
 | 1.1 | 04.12.2026 | Veraltete Repo-Angaben entfernt; tatsächlichen Dokumentbestand und bestätigte Arbeitsreihenfolge festgehalten; Detailbeschreibungen an die zuständigen Handbücher zurückverwiesen |
-| 1.2 | 04.12.2026 | Dokumentversionen synchronisiert; redaktionelle variable Teamzahl und vereinheitlichte Fehler- und Budgetregeln abgebildet |
+| 1.2 | 04.12.2026 | Dokumentversionen synchronisiert; Fehlereskalation, Budgetquelle und Interviewregel vereinheitlicht |
+| 1.3 | 04.12.2026 | Direktnachrichtenregel auf Plattformen mit DM-Funktion begrenzt; weitere bereinigte Dokumentversionen aktualisiert |
