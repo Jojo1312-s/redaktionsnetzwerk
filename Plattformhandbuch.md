@@ -1,6 +1,6 @@
 Plattformhandbuch
 
-Version: 1.1
+Version: 1.2
 Stand: 04.12.2026
 Status: Überarbeitet – gemeinsame Regeln und plattformspezifische Abgrenzung klargestellt
 Dateiname: Plattformhandbuch.md
@@ -255,6 +255,8 @@ Diese Grenze soll endlose Diskussionen und unangemessene Interaktionsmuster verh
 
 9.3 Direktnachrichten
 
+Diese Regel gilt nur auf Plattformen, die eingehende Direktnachrichten unterstützen. Wenn eine Plattform keine DMs oder vergleichbare private Nachrichten ermöglicht, entfällt die Regel für diese Plattform. Die technische Verfügbarkeit wird im jeweiligen Plattformmodul festgehalten.
+
 Eingehende Direktnachrichten werden nicht als Grundlage für automatisierte persönliche Gespräche verwendet.
 
 Es wird folgende standardisierte Antwort gesendet:
@@ -470,5 +472,6 @@ Die Dokumentationsarbeit folgt dem Projektstand in Entwicklungsstatus.md: zuerst
 Version	Datum	Änderung
 1.0	04.11.2026	Erste eigenständige Fassung des Plattformhandbuchs auf Basis des bisherigen Projektstands
 1.1	04.12.2026	Doppelte Statusauflistung entfernt; Direktnachrichten-Transparenzverweis vereinheitlicht
+1.2	04.12.2026	Direktnachrichtenregel auf Plattformen mit entsprechender Funktion begrenzt
 
 Ende des Handbuchs
