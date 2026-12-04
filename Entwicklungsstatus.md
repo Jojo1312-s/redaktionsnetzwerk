@@ -26,20 +26,20 @@ Bestätigte Reihenfolge:
 
 ## 3. Stand des Repositorys
 
-Der aktuelle Hauptzweig enthält die folgenden Konzept- und Statusdokumente:
+Der Repository-Stand dieses Bereinigungsbranches enthält die folgenden Konzept- und Statusdokumente:
 
 | Dokument | Dokumentationsstand |
 |---|---|
 | Projektgrundlage.md | Version 1.1; Projektziel, Grundlagen und Struktur |
-| Redaktionshandbuch.md | Version 1.0; Profile und redaktionelle Zusammenarbeit |
-| Plattformhandbuch.md | Version 1.0; gemeinsame Plattformregeln |
-| Technische-Architektur.md | Version 1.0; geplante technische Architektur |
-| Betriebs-und-Sicherheitskonzept.md | Version 1.0; Betrieb, Kontrolle und Sicherheit |
-| Plattformmodule/Telegram.md | Konzept ausgearbeitet; technische Umsetzung offen |
-| Plattformmodule/TikTok.md | Grundkonzept; plattformspezifische Prüfung offen |
-| Plattformmodule/Instagram.md | Grundkonzept; plattformspezifische Prüfung offen |
-| Plattformmodule/YouTube.md | Grundkonzept; technische und plattformspezifische Details teilweise offen |
-| Plattformmodule/Snapchat.md | Grundkonzept; technische und plattformspezifische Details teilweise offen |
+| Redaktionshandbuch.md | Version 1.1; Profile und redaktionelle Zusammenarbeit |
+| Plattformhandbuch.md | Version 1.1; gemeinsame Plattformregeln |
+| Technische-Architektur.md | Version 1.1; geplante technische Architektur |
+| Betriebs-und-Sicherheitskonzept.md | Version 1.1; Betrieb, Kontrolle und Sicherheit |
+| Plattformmodule/Telegram.md | Version 1.1; Grundkonzept dokumentiert, technische Prüfung offen |
+| Plattformmodule/TikTok.md | Version 1.1; Grundkonzept dokumentiert, plattformspezifische Prüfung offen |
+| Plattformmodule/Instagram.md | Version 1.1; Grundkonzept dokumentiert, plattformspezifische Prüfung offen |
+| Plattformmodule/YouTube.md | Version 1.1; Grundkonzept dokumentiert, technische und plattformspezifische Details teilweise offen |
+| Plattformmodule/Snapchat.md | Version 1.1; Grundkonzept dokumentiert, technische und plattformspezifische Details teilweise offen |
 
 Die oben genannten Dateien sind im Repository vorhanden. Die frühere Anweisung, sie erst in GitHub zu übernehmen, ist damit erledigt und wird nicht weiter als offener Arbeitspunkt geführt.
 
