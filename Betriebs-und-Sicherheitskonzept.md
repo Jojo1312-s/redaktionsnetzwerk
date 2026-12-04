@@ -1,8 +1,8 @@
 Betriebs- und Sicherheitskonzept
 
-Version: 1.0
-Stand: 04.11.2026
-Status: Erstfassung
+Version: 1.1
+Stand: 04.12.2026
+Status: Überarbeitet – gemeinsame Betriebsregeln und technische Umsetzung abgegrenzt
 Dateiname: Betriebs-und-Sicherheitskonzept.md
 
 ⸻
@@ -545,7 +545,7 @@ Verbrauch	Reaktion
 90 %	Kritische Warnung und Einschränkung kostenintensiver Prozesse
 100 %	Stopp neuer kostenintensiver Produktionsaufträge
 
-Wartung, Datensicherung und sicherheitsrelevante Grundfunktionen sollen nach Möglichkeit weiterlaufen.
+Diese Fortbetriebsprioritäten sind hier verbindlich festgelegt; technische Überwachung und Umsetzung sind in Technische-Architektur.md beschrieben.
 
 Die tatsächliche Ressourcenverteilung und technische Umsetzung der Budgetgrenzen sind noch festzulegen.
 
@@ -557,12 +557,7 @@ Wichtige Aufgaben sollen dauerhaft gespeichert werden, damit sie nach einer Stö
 
 Dabei gelten folgende Anforderungen:
 
-* Aufgaben dürfen bei einem vorübergehenden Ausfall nicht unkontrolliert verloren gehen.
-* Wiederholungsversuche müssen protokolliert werden.
-* Doppelte Ausführungen müssen verhindert werden.
-* Wiederhergestellte Dienste müssen kontrolliert anlaufen.
-* Der Koordinationsagent muss wiederhergestellte Aufgaben auf Aktualität prüfen.
-* Kritische Ausfälle müssen dem Projektbetreiber gemeldet werden.
+Die technische Warteschlange, Wiederholungsversuche und der Schutz vor doppelter Ausführung sind in Technische-Architektur.md, Abschnitt 12, festgelegt. Dieses Konzept regelt die betrieblichen Wiederherstellungsziele, Zuständigkeiten und Eskalation kritischer Ausfälle.
 
 Die konkreten Wiederherstellungsziele, Backup-Intervalle und technischen Verfahren sind noch offen.
 
@@ -587,48 +582,19 @@ Diese Punkte müssen vor beziehungsweise während der Implementierung einzeln au
 
 19. Aktueller Stand
 
-Status: Betriebs- und Sicherheitsregeln konzeptionell beschrieben.
-
-Bereits festgelegt sind:
-
-* alleinige uneingeschränkte Adminrechte des Projektbetreibers,
-* begrenzte Rechte des Koordinationsagenten,
-* keine administrativen Rechte für Redaktionsagenten,
-* autonome Routinearbeit innerhalb festgelegter Grenzen,
-* menschliche Freigabe sensibler und kontroverser Inhalte,
-* ausdrückliche Freigabe des Projektbetreibers für risikoreiche Inhalte,
-* keine Veröffentlichung bei ungeklärten Tatsachen oder Rechten,
-* zentrales Dashboard mit sieben Agenten,
-* individuelle und gemeinsame Pausenfunktionen,
-* Erhalt des Arbeitsstands bei einer Pause,
-* zentraler Redaktionskalender,
-* Chatsteuerung über den Koordinationsagenten,
-* nachvollziehbare Darstellung von Parameteränderungen,
-* vollständiges Audit-Log relevanter Aktionen,
-* tägliche, wöchentliche und monatliche Berichte,
-* drei Benachrichtigungsstufen,
-* Push-Benachrichtigungen auf iPhone und iPad,
-* keine E-Mail-Benachrichtigungen,
-* selektive Datenfreigabe,
-* eine Woche Aufbewahrung personenbezogener Kommentar- und Moderationsdaten als Grundregel,
-* zwei übergeordnete Not-Aus-Stufen,
-* eigenständiger Telegram-Not-Aus,
-* kontrollierter Wiederanlauf,
-* Budgetüberwachung mit 70-, 90- und 100-Prozent-Schwellen.
-
-Die technische Umsetzung ist noch nicht abgeschlossen.
+Status: Betriebs- und Sicherheitsregeln sind konzeptionell dokumentiert; die technische Umsetzung ist nicht nachgewiesen. Die verbindlichen Regeln und noch offenen Punkte stehen in den Abschnitten 3–18 dieses Handbuchs. Der repoweite Umsetzungsstand steht in Entwicklungsstatus.md.
 
 20. Nächste Arbeitsschritte
 
-1. Diese Datei als Betriebs-und-Sicherheitskonzept.md in Git übernehmen.
-2. Anschließend die Plattformmodule einzeln erstellen beziehungsweise vervollständigen.
-3. Danach den Entwicklungsstatus.md erstellen.
-4. Die offenen Sicherheitsentscheidungen vor der Implementierung konkretisieren.
-5. Not-Aus, Berechtigungen, Freigaben und Wiederherstellung technisch testen, bevor das Netzwerk produktiv arbeitet.
+1. Bestehende Regeln zu Freigaben, Risiko, Datenschutz, Betrieb und Not-Aus mit den anderen Handbüchern abgleichen und Doppelungen auflösen.
+2. Offene Betriebs- und Sicherheitsentscheidungen klären, die für ein vollständiges Konzept erforderlich sind.
+3. Gemeinsam überprüfbare Kriterien für den Konzeptabschluss festlegen.
+4. Erst danach technische Anforderungen und Tests für die Umsetzung planen.
 
 21. Änderungsprotokoll
 
 Version	Datum	Änderung
 1.0	04.11.2026	Erste eigenständige Fassung des Betriebs- und Sicherheitskonzepts auf Basis des bisherigen Projektstands
+1.1	04.12.2026	Statuslisten und doppelte technische Fehlerregeln gekürzt; aktuelle Arbeitsreihenfolge ergänzt
 
 Ende des Handbuchs
