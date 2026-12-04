@@ -253,7 +253,7 @@ Die redaktionelle Logik bleibt von der technischen Plattformanbindung getrennt.
 
 10.2 Fehlerbehandlung
 
-Fehlerprotokollierung, Wiederholungsversuche und Schutz vor Doppelveröffentlichungen folgen Technische-Architektur.md, Abschnitt 12. Eine endgültig fehlgeschlagene Veröffentlichung nach ausgeschöpften Wiederholungsversuchen löst die sofortige kritische Benachrichtigung nach Betriebs-und-Sicherheitskonzept.md, Abschnitte 10.2–10.3, aus. Dieses Modul ergänzt nur TikTok-spezifische API-Fehler und technische Besonderheiten.
+Die gemeinsame technische Fehlerbehandlung steht in Technische-Architektur.md, Abschnitt 12. Kritische Ereignisse und Benachrichtigungen sind in Betriebs-und-Sicherheitskonzept.md, Abschnitt 10, geregelt. Dieses Modul ergänzt nur TikTok-spezifische API-Fehler und technische Besonderheiten.
 
 11. Leistungsanalyse
 
