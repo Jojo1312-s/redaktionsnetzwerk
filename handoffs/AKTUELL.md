@@ -37,10 +37,16 @@ Quellen: [Entwicklungsstatus](https://github.com/Jojo1312-s/redaktionsnetzwerk/b
 - Der dauerhafte Handoff wird in `handoffs/AKTUELL.md` geführt.
 - **Erfolgskriterien des Testlaunchs (vom Nutzer am 04.12.2026 bestätigt):** (1) eine funktionierende Interface-App, mit der die KI-Agenten gesteuert werden können; (2) Social-Media-Aktivität der Agenten.
 
+## Erste Bestandsaufnahme
+
+Die Zwecke der Hauptdokumente sind getrennt beschrieben: Projektgrundlage (Ziele und Prinzipien), Redaktionshandbuch (Profile und Zusammenarbeit), Plattformhandbuch (gemeinsame Plattformregeln), Technische Architektur (gemeinsame technische Struktur), Betriebs- und Sicherheitskonzept (Betrieb, Rechte, Freigaben und Sicherheit), Plattformmodule (jeweilige Plattformdetails) sowie Entwicklungsstatus (Stand und offene Arbeit). Die README enthält bisher nur eine Überschrift.
+
+**Kandidaten für Überschneidungen, noch nicht als Fehler bestätigt:** Agentenzahl und Rollen erscheinen in mehreren Handbüchern; Autonomie, Freigaben und Sicherheit werden netzwerkweit wie auch in Plattformregeln behandelt; technische Plattformanbindungen tauchen in Architektur und Plattformmodulen auf. Ein Teil davon kann der eigenständigen Nutzbarkeit der Handbücher dienen. Die konkreten Passagen müssen verglichen werden.
+
 ## Nächster Schritt
 
-**Ein Bestandsverzeichnis mit Zuständigkeit der Dokumente erstellen und darin Dopplungen sowie Widersprüche markieren.** Noch keine Aussagen eigenmächtig zusammenführen oder verwerfen.
+**Konkrete Überschneidungen und Widersprüche zwischen den Handbüchern mit Fundstellen vergleichen.** Noch nichts zusammenführen, löschen oder umformulieren.
 
-**Erledigt, wenn:** jedes vorhandene Dokument einem Zweck zugeordnet ist und die zu klärenden Überschneidungen und Widersprüche nachvollziehbar mit Fundstellen aufgelistet sind.
+**Erledigt, wenn:** jeder geprüfte Fall als absichtliche Wiederholung, unnötige Dopplung, Ergänzung oder echter Widerspruch eingeordnet und die nötige Entscheidung sichtbar ist.
 
-Danach entscheiden wir gemeinsam, welche Fassung oder Regel jeweils maßgeblich ist, bereinigen die Dokumente und arbeiten das vollständige Konzept weiter aus. Erst danach planen wir die Umsetzung.
+Danach entscheiden wir gemeinsam über maßgebliche Aussagen und bereinigen die Texte. Anschließend schließen wir fehlende Konzeptteile ab; Umsetzung kommt danach.
