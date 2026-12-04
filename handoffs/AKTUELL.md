@@ -31,12 +31,12 @@ Quellen: [Entwicklungsstatus](https://github.com/Jojo1312-s/redaktionsnetzwerk/b
 - Ziel ist ein Testlaunch des Redaktionsnetzwerks, nicht nur weitere konzeptionelle Ausarbeitung ohne Endpunkt.
 - Die Arbeit soll gemeinsam und Schritt für Schritt ablaufen.
 - Der dauerhafte Handoff wird in `handoffs/AKTUELL.md` geführt.
-- Es gibt noch keine gemeinsam festgelegten Kriterien dafür, wann das Konzept testlaunch-bereit ist.
+- **Erfolgskriterien des Testlaunchs (vom Nutzer am 04.12.2026 bestätigt):** (1) eine funktionierende Interface-App, mit der die KI-Agenten gesteuert werden können; (2) Social-Media-Aktivität der Agenten.
 
 ## Nächster Schritt
 
-**Gemeinsam den Umfang und das Erfolgskriterium des Testlaunchs festlegen.** Erst danach daraus eine kurze, überprüfbare Checkliste ableiten, welche Konzeptentscheidungen vor dem Testlaunch wirklich abgeschlossen sein müssen.
+**Als Nächstes den ersten Social-Media-Test eingrenzen.** Zuerst gemeinsam auswählen, auf welcher Plattform die Agentenaktivität beginnen soll. Danach legen wir Schritt für Schritt fest, welche minimale Steuerung die Interface-App bieten muss und welche Aktivität den Test belegt.
 
-**Erledigt, wenn:** Umfang und Erfolg des Testlaunchs in klaren, vom Nutzer bestätigten Punkten beschrieben sind.
+**Erledigt, wenn:** die erste Plattform für den Test vom Nutzer bestätigt ist.
 
-Die vielen offenen Punkte im Entwicklungsstatus werden erst anschließend einzeln darauf geprüft, ob sie für diesen Testlaunch erforderlich sind oder später bearbeitet werden können.
+Die vielen offenen Punkte im Entwicklungsstatus werden erst anschließend darauf geprüft, ob sie für diesen Testlaunch erforderlich sind oder später bearbeitet werden können.
