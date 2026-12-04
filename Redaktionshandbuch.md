@@ -532,12 +532,7 @@ Die konzeptionelle Festlegung bedeutet nicht, dass die Agenten bereits technisch
 
 16. Nächste Arbeitsschritte
 
-1. Die Datei als Redaktionshandbuch.md in Git übernehmen.
-2. Individuelle Spezialisierungen der sechs Redaktionsagenten aus den bestehenden Quellen zusammentragen.
-3. Den ursprünglichen Entscheidungsstatus jeder Spezialisierung prüfen.
-4. Offene Spezialisierungen einzeln bestätigen oder verwerfen.
-5. Anschließend das Plattformhandbuch.md erstellen.
-
+Die individuellen Spezialisierungen und ihre Entscheidungsstände werden im Rahmen der Konzeptbereinigung geprüft und anschließend vervollständigt. Die weitere Reihenfolge richtet sich nach Entwicklungsstatus.md; technische Umsetzung folgt erst nach Abschluss des Gesamtkonzepts.
 17. Änderungsprotokoll
 
 Version	Datum	Änderung
