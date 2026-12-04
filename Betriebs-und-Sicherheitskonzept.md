@@ -1,6 +1,6 @@
 Betriebs- und Sicherheitskonzept
 
-Version: 1.1
+Version: 1.2
 Stand: 04.12.2026
 Status: Überarbeitet – gemeinsame Betriebsregeln und technische Umsetzung abgegrenzt
 Dateiname: Betriebs-und-Sicherheitskonzept.md
@@ -327,7 +327,7 @@ Bei kritischen Ereignissen muss eine sofortige Benachrichtigung erfolgen.
 Dazu gehören insbesondere:
 
 * Ausfall eines Agenten,
-* fehlgeschlagene Veröffentlichung,
+* endgültig fehlgeschlagene Veröffentlichung nach ausgeschöpften Wiederholungsversuchen,
 * ungewöhnlicher Reichweitenabfall,
 * kritischer Budgetverbrauch,
 * Sicherheitsvorfall,
@@ -596,5 +596,6 @@ Status: Betriebs- und Sicherheitsregeln sind konzeptionell dokumentiert; die tec
 Version	Datum	Änderung
 1.0	04.11.2026	Erste eigenständige Fassung des Betriebs- und Sicherheitskonzepts auf Basis des bisherigen Projektstands
 1.1	04.12.2026	Statuslisten und doppelte technische Fehlerregeln gekürzt; aktuelle Arbeitsreihenfolge ergänzt
+1.2	04.12.2026	Kritische Veröffentlichungsfehler als endgültiges Scheitern nach Wiederholungsversuchen präzisiert
 
 Ende des Handbuchs
