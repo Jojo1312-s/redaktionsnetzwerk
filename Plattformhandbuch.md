@@ -464,12 +464,7 @@ Die Details der gemeinsamen Kommentar- und Direktnachrichtenregeln, der Kennzeic
 
 19. Nächste Arbeitsschritte
 
-1. Diese Datei als Plattformhandbuch.md in Git übernehmen.
-2. Anschließend Technische-Architektur.md erstellen.
-3. Die gemeinsamen technischen Grundlagen und Produktionsprozesse festlegen.
-4. Danach das Betriebs-und-Sicherheitskonzept.md erstellen.
-5. Im Anschluss die einzelnen Plattformmodule ausarbeiten beziehungsweise vorhandene Plattformkonzepte übertragen.
-
+Die Dokumentationsarbeit folgt dem Projektstand in Entwicklungsstatus.md: zuerst das Gesamtkonzept bereinigen und vervollständigen. Danach werden die plattformspezifischen Anforderungen und die dafür nötigen technischen Prüfungen abgeschlossen; die Implementierung folgt erst anschließend.
 20. Änderungsprotokoll
 
 Version	Datum	Änderung
