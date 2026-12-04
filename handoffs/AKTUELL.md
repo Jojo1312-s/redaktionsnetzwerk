@@ -2,51 +2,44 @@
 
 **Stand:** 04.12.2026  
 **Repository:** [Jojo1312-s/redaktionsnetzwerk](https://github.com/Jojo1312-s/redaktionsnetzwerk)  
-**Branch:** `main`  
-**Letzter im GitHub-Repository sichtbarer Push:** 04.11.2026
+**Standardbranch:** `main`  
+**Arbeitsbranch:** [`docs/concept-cleanup`](https://github.com/Jojo1312-s/redaktionsnetzwerk/tree/docs/concept-cleanup)  
+**Status:** Bereinigungen liegen auf dem Arbeitsbranch und sind noch nicht in `main` übernommen.
 
-## Ziel unserer Zusammenarbeit
+## Ziel der Zusammenarbeit
 
-Der Nutzer möchte das Konzept des Redaktionsnetzwerks **gemeinsam und Schritt für Schritt so weit fertigstellen, dass ein Testlaunch möglich ist**. Wir gehen die dafür nötigen Schritte der Reihe nach durch und stimmen Entscheidungen gemeinsam ab.
+Das Konzept soll gemeinsam und Schritt für Schritt fertiggestellt werden, bevor die technische Umsetzung beginnt. Ziel ist ein Testlaunch. Als Erfolg gelten:
 
-## Arbeitsweise
+1. Eine funktionierende Interface-App, mit der die KI-Agenten gesteuert werden.
+2. Social-Media-Aktivität der Agenten.
 
-- Immer nur den nächsten nötigen Schritt bearbeiten und seinen Abschluss klar benennen.
-- Zuerst den bestehenden Dokumentbestand ordnen und Dopplungen sowie Widersprüche sichtbar machen.
-- Widersprüche nicht stillschweigend auflösen; gemeinsam entscheiden, welche Aussagen gelten.
-- Danach das Konzept vollständig fertigstellen. Erst anschließend beginnt die Umsetzung, sofern der Nutzer nichts anderes entscheidet.
-- Die Zahl der Redaktionen als veränderbare Projektgröße behandeln; sie begrenzt nicht automatisch die übrige Konzeptarbeit.
-- Offene Punkte aus alten Planungsdokumenten nicht ungeprüft als Pflichtumfang übernehmen. Gemeinsam klären, was zum vollständigen Konzept gehört und was ausdrücklich später kommt.
-- Ein Konzept gilt erst als fertig, wenn gemeinsam festgelegte, überprüfbare Abschlusskriterien erfüllt sind.
-- Tatsächlich implementierte oder getestete Funktionen von bloßen Konzepten und Planungen unterscheiden.
+## Bestätigte Arbeitsregeln und Entscheidungen
 
-## Aktueller Stand laut Repository
+- Zuerst bestehende Dokumente bereinigen, danach offene Konzeptfragen klären und Abschlusskriterien festlegen. Erst dann beginnt die Umsetzung.
+- Die sechs Redaktionen sind der aktuelle Ausgangsbestand. Der Nutzer kann Redaktionen hinzufügen oder entfernen; die Zahl begrenzt den übrigen Konzeptumfang nicht.
+- Handoffs werden nur auf ausdrücklichen Aufruf von `/handoff` aktualisiert. `/weiter` liest den letzten Handoff. `/clear` ist für das Löschen des aktuellen Chats vorgesehen.
+- Direktnachrichtenregeln gelten nur auf Plattformen, die DMs unterstützen. Wenn eine Plattform keine DMs ermöglicht, entfällt die Regel dort. Die technische Verfügbarkeit wird später geprüft.
 
-Das Repository enthält ein Konzept für sechs redaktionelle Identitäten, einen Koordinationsagenten und fünf Plattformen. Die Kernhandbücher und fünf Plattformmodule sind vorhanden. Der Entwicklungsstatus beschreibt das Projekt als konzeptionell ausgearbeitet; eine technische Implementierung oder ein Produktivbetrieb ist dort nicht nachgewiesen.
+## Aktueller Arbeitsstand
 
-Der Entwicklungsstatus trägt den Stand **04.11.2026** und ist damit gegenüber diesem Handoff älter. Er nennt als nächste Schritte unter anderem, Handbücher erst in GitHub zu übernehmen. Die Handbücher liegen jedoch bereits im aktuellen Repository. Außerdem verweist er auf ein ursprüngliches `Handoff.md`; im aktuellen Hauptverzeichnis liegt es nicht. GitHub zeigt einen Commit **„Delete Handoff.md“** vom 04.11.2026. Diese Statuspunkte sind daher veraltet und sollten nicht ungeprüft als aktuelle To-dos behandelt werden.
+Die jüngste Bereinigung und Konsistenzprüfung erfolgte auf `docs/concept-cleanup`. Die geänderten Handbücher dort tragen Version 1.2; der Entwicklungsstatus trägt Version 1.3. Es wurde kein PR erstellt und nichts nach `main` gemergt.
 
-Quellen: [Entwicklungsstatus](https://github.com/Jojo1312-s/redaktionsnetzwerk/blob/main/Entwicklungsstatus.md.), [Projektgrundlage](https://github.com/Jojo1312-s/redaktionsnetzwerk/blob/main/Projektgrundlage.md), [Technische Architektur](https://github.com/Jojo1312-s/redaktionsnetzwerk/blob/main/Technische-Architektur.md), [Betriebs- und Sicherheitskonzept](https://github.com/Jojo1312-s/redaktionsnetzwerk/blob/main/Betriebs-und-Sicherheitskonzept.md).
+Auf dem Arbeitsbranch wurden:
 
-## Bestätigte Entscheidungen aus der Zusammenarbeit
+- die Benachrichtigung nach Veröffentlichungsfehlern vereinheitlicht: Nach ausgeschöpften Wiederholungsversuchen gilt die Veröffentlichung als endgültig fehlgeschlagen und löst sofort eine kritische Benachrichtigung aus;
+- die doppelte Budgetaufteilung aus der technischen Architektur entfernt; maßgeblich ist das Betriebs- und Sicherheitskonzept;
+- Telegram-Querverweise korrigiert;
+- Interviewformate als von Menschen geführte Formate präzisiert und die doppelte Einschränkung zusammengeführt;
+- Direktnachrichtenregeln auf Plattformen mit DM-Funktion begrenzt.
 
-- Ziel ist, das Konzept vollständig fertigzustellen, damit anschließend ein Testlaunch umgesetzt werden kann.
-- Vor der Umsetzung werden bestehende Dokumente auf Dopplungen und Widersprüche bereinigt.
-- Die Zahl der Redaktionen ist eine variable Größe und kein Grund, den übrigen Konzeptumfang vorzeitig zu verkleinern.
-- Die Arbeit soll gemeinsam und Schritt für Schritt ablaufen.
-- Der dauerhafte Handoff wird in `handoffs/AKTUELL.md` geführt.
-- **Erfolgskriterien des Testlaunchs (vom Nutzer am 04.12.2026 bestätigt):** (1) eine funktionierende Interface-App, mit der die KI-Agenten gesteuert werden können; (2) Social-Media-Aktivität der Agenten.
+Bei der letzten Prüfung des Arbeitsbranchs wurden keine weiteren eindeutigen Widersprüche gefunden. Das Konzept bleibt unvollständig: Unter anderem sind die Risikokriterien und die überprüfbaren Abschlusskriterien für das Gesamtkonzept noch festzulegen. Die technische Prüfung der DM-Funktionen und Plattform-APIs ist für später vorgesehen. Eine Interface-App oder Plattformintegration ist im Repository nicht als implementiert nachgewiesen.
 
-## Erste Bestandsaufnahme
+## Stand von `main`
 
-Die Zwecke der Hauptdokumente sind getrennt beschrieben: Projektgrundlage (Ziele und Prinzipien), Redaktionshandbuch (Profile und Zusammenarbeit), Plattformhandbuch (gemeinsame Plattformregeln), Technische Architektur (gemeinsame technische Struktur), Betriebs- und Sicherheitskonzept (Betrieb, Rechte, Freigaben und Sicherheit), Plattformmodule (jeweilige Plattformdetails) sowie Entwicklungsstatus (Stand und offene Arbeit). Die README enthält bisher nur eine Überschrift.
+`main` enthält noch den älteren Entwicklungsstatus unter dem Dateinamen `Entwicklungsstatus.md.` (mit abschließendem Punkt) sowie die noch nicht übernommenen Konzeptstände. Der aktuelle Entwicklungsstatus und die bereinigten Handbücher stehen auf dem Arbeitsbranch unter `Entwicklungsstatus.md` ohne Punkt.
 
-**Kandidaten für Überschneidungen, noch nicht als Fehler bestätigt:** Agentenzahl und Rollen erscheinen in mehreren Handbüchern; Autonomie, Freigaben und Sicherheit werden netzwerkweit wie auch in Plattformregeln behandelt; technische Plattformanbindungen tauchen in Architektur und Plattformmodulen auf. Ein Teil davon kann der eigenständigen Nutzbarkeit der Handbücher dienen. Die konkreten Passagen müssen verglichen werden.
+## Nächster konkreter Schritt
 
-## Nächster Schritt
+Den Arbeitsbranch [`docs/concept-cleanup`](https://github.com/Jojo1312-s/redaktionsnetzwerk/tree/docs/concept-cleanup) prüfen und gemeinsam entscheiden, ob die Bereinigungen nach `main` übernommen werden. Danach die offenen Konzeptfragen priorisieren und als nächstes überprüfbare Abschlusskriterien für das Konzept festlegen.
 
-**Konkrete Überschneidungen und Widersprüche zwischen den Handbüchern mit Fundstellen vergleichen.** Noch nichts zusammenführen, löschen oder umformulieren.
-
-**Erledigt, wenn:** jeder geprüfte Fall als absichtliche Wiederholung, unnötige Dopplung, Ergänzung oder echter Widerspruch eingeordnet und die nötige Entscheidung sichtbar ist.
-
-Danach entscheiden wir gemeinsam über maßgebliche Aussagen und bereinigen die Texte. Anschließend schließen wir fehlende Konzeptteile ab; Umsetzung kommt danach.
+**Erledigt, wenn:** die Branch-Änderungen geprüft und eine Übernahmeentscheidung getroffen wurde; anschließend ist der nächste Konzeptschritt klar benannt.
