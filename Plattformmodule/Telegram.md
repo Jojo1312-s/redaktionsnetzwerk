@@ -169,11 +169,7 @@ Es dürfen keine fehlenden Telegram-Statistiken geschätzt oder als tatsächlich
 
 6.4 Fehlerbehandlung
 
-Bei einer fehlgeschlagenen Veröffentlichung wird ein erneuter Versuch entsprechend den festgelegten Wiederholungsregeln unternommen.
-
-Die Wiederholungsversuche und Protokollierung folgen Technische-Architektur.md, Abschnitt 12. Eine endgültig fehlgeschlagene Veröffentlichung nach ausgeschöpften Wiederholungsversuchen löst die sofortige kritische Benachrichtigung nach Betriebs-und-Sicherheitskonzept.md, Abschnitte 10.2–10.3, aus.
-
-Die technische Verarbeitung muss Idempotenz gewährleisten, damit ein erneut verarbeiteter Auftrag nicht unkontrolliert einen doppelten Beitrag erzeugt.
+Technische Wiederholungen und Schutz vor Doppelveröffentlichungen richten sich nach Technische-Architektur.md, Abschnitt 12. Kritische Benachrichtigungen folgen Betriebs-und-Sicherheitskonzept.md, Abschnitt 10.
 
 7. Interaktionen
 
