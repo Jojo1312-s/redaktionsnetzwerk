@@ -1,6 +1,6 @@
 Plattformmodul: TikTok
 
-Version: 1.1
+Version: 1.2
 Stand: 04.12.2026
 Status: Überarbeitet – gemeinsame Regeln auf Hauptquellen zurückgeführt; technische Prüfung offen
 Dateipfad: Plattformmodule/TikTok.md
@@ -253,13 +253,7 @@ Die redaktionelle Logik bleibt von der technischen Plattformanbindung getrennt.
 
 10.2 Fehlerbehandlung
 
-Fehlgeschlagene Veröffentlichungen müssen nachvollziehbar protokolliert werden.
-
-Wiederholungsversuche dürfen keine doppelten Veröffentlichungen erzeugen.
-
-Bei wiederholtem Scheitern wird der Koordinationsagent informiert.
-
-Die konkrete technische Umsetzung ist noch offen.
+Fehlerprotokollierung, Wiederholungsversuche und Schutz vor Doppelveröffentlichungen folgen Technische-Architektur.md, Abschnitt 12. Eine endgültig fehlgeschlagene Veröffentlichung nach ausgeschöpften Wiederholungsversuchen löst die sofortige kritische Benachrichtigung nach Betriebs-und-Sicherheitskonzept.md, Abschnitte 10.2–10.3, aus. Dieses Modul ergänzt nur TikTok-spezifische API-Fehler und technische Besonderheiten.
 
 11. Leistungsanalyse
 
@@ -393,5 +387,6 @@ Die aktuelle Dokumentationsarbeit besteht darin, dieses Modul mit den gemeinsame
 Version	Datum	Änderung
 1.0	04.11.2026	Erstfassung des TikTok-Plattformmoduls auf Basis der gemeinsamen Netzwerkregeln
 1.1	04.12.2026	Gemeinsame Profile und Regeln auf Hauptquellen zurückgeführt; veraltete Git-Aufgabe entfernt
+1.2	04.12.2026	Fehlereskalation auf die gemeinsame technische und betriebliche Regel zurückgeführt
 
 Ende des Plattformmoduls
