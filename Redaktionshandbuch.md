@@ -1,6 +1,6 @@
 Redaktionshandbuch
 
-Version: 1.1
+Version: 1.2
 Stand: 04.12.2026
 Status: Überarbeitet – gemeinsame Regeln auf Zuständigkeiten zurückgeführt
 Dateiname: Redaktionshandbuch.md
@@ -79,10 +79,6 @@ Mögliche Formate
 Visuelle Ausrichtung
 
 Authentische Fotografie, Menschen, Alltagssituationen und reale Orte stehen im Mittelpunkt.
-
-Besondere Grenze
-
-KI-Agenten führen keine eigenständigen Interviews und nehmen keinen direkten persönlichen Kontakt zu Interviewpartnern auf. Interviews benötigen menschliche Beteiligung.
 
 4.2 Protestmedium
 
@@ -270,10 +266,6 @@ Visuelle Ausrichtung
 * spontane Aufnahmen
 * digitale Collagen
 * aktuelle Trendformate
-
-Besondere Grenze
-
-KI-Agenten führen keine eigenständigen Straßeninterviews und nehmen keinen direkten persönlichen Kontakt zu Beteiligten auf.
 
 Abgrenzung zum Satiremedium
 
@@ -466,7 +458,7 @@ Die Redaktionsagenten arbeiten eigenständig innerhalb ihrer Profile. Die verbin
 
 12. Interaktion mit Menschen
 
-Für alle Identitäten gilt das netzwerkweite Prinzip „Keine menschliche Nachahmung in Interaktion“ aus Projektgrundlage.md, Abschnitt 8.4. Die Agenten führen keine eigenständigen Interviews und nehmen keinen direkten persönlichen Kontakt zu Interviewpartnern auf; Interviews erfordern menschliche Beteiligung.
+Für alle Identitäten gilt das netzwerkweite Prinzip „Keine menschliche Nachahmung in Interaktion“ aus Projektgrundlage.md, Abschnitt 8.4. In den Profilen genannte Interviewformate werden von Menschen geführt. Agenten führen keine Interviews eigenständig und nehmen keinen direkten persönlichen Kontakt zu Interviewpartnern oder Beteiligten auf.
 
 Kommentare und Direktnachrichten richten sich nach Plattformhandbuch.md, Abschnitt 9. Die Agenten führen keine privaten Direktnachrichten-Gespräche fort. Plattformmodule beschreiben ausschließlich plattformspezifische technische Möglichkeiten und Grenzen.
 
@@ -537,6 +529,7 @@ Die individuellen Spezialisierungen und ihre Entscheidungsstände werden im Rahm
 
 Version	Datum	Änderung
 1.0	04.11.2026	Erste eigenständige Fassung des Redaktionshandbuchs auf Basis des bisherigen Projektstands
-1.1	04.12.2026	Dreifache Wiederholung der Interviewgrenze entfernt; Interaktions- und Freigaberegeln auf Hauptquellen zurückgeführt
+1.1	04.12.2026	Interaktions- und Freigaberegeln auf Hauptquellen zurückgeführt
+1.2	04.12.2026	Interviewformate für alle Profile auf menschliche Gesprächsführung begrenzt; doppelte Interviewgrenze zusammengeführt
 
 Ende des Handbuchs
