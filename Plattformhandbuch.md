@@ -1,8 +1,8 @@
 Plattformhandbuch
 
-Version: 1.0
-Stand: 04.11.2026
-Status: Erstfassung
+Version: 1.1
+Stand: 04.12.2026
+Status: Überarbeitet – gemeinsame Regeln und plattformspezifische Abgrenzung klargestellt
 Dateiname: Plattformhandbuch.md
 
 ⸻
@@ -396,7 +396,7 @@ Insbesondere sind keine freiwilligen allgemeinen KI-Hinweise vorgesehen in:
 * sämtlichen Beiträgen,
 * allgemeinen Kanalinformationen.
 
-Bei einer direkten Nachfrage in einer Direktnachricht wird die festgelegte Transparenzantwort verwendet.
+Bei einer direkten Nachfrage in einer Direktnachricht gilt die standardisierte Antwort aus Abschnitt 9.3.
 
 Wichtig: Gesetzlich oder durch Plattformregeln vorgeschriebene Kennzeichnungen bleiben davon unberührt.
 
@@ -458,35 +458,9 @@ Die Plattformmodule konkretisieren dieses Handbuch, ohne die gemeinsamen Netzwer
 
 18. Aktueller Stand
 
-Status: Gemeinsame Plattformstrategie und grundlegende Regeln festgelegt.
+Die gemeinsamen Plattformregeln sind in diesem Handbuch festgelegt. Plattformmodule ergänzen diese Regeln um konkrete Formate, offizielle Funktionen, API-Berechtigungen und technische Einschränkungen. Der jeweilige Prüf- und Umsetzungsstand wird im Entwicklungsstatus.md geführt.
 
-Bereits festgelegt sind:
-
-* Plattformunabhängigkeit der redaktionellen Grundlage,
-* individuelle Anpassung von Inhalten an Plattformen,
-* keine Pflicht zur Veröffentlichung jedes Inhalts auf jeder Plattform,
-* Nutzung von Trends im Rahmen des jeweiligen redaktionellen Profils,
-* getrennte Betrachtung von gesellschaftlicher Relevanz und Reichweitenpotenzial,
-* zentrale Koordination des Veröffentlichungsplans,
-* plattformübergreifende Weiterverwendung von Inhalten,
-* Interaktion nur im Rahmen offizieller Plattformfunktionen,
-* das Prinzip „Keine menschliche Nachahmung in Interaktion“,
-* maximal zwei eigene Antworten auf denselben externen Account unter demselben Beitrag,
-* standardisierte Antwort auf Direktnachrichten,
-* keine freiwillige allgemeine Kennzeichnung aller Accounts als KI-verwaltet,
-* Einhaltung verpflichtender gesetzlicher und plattformseitiger Kennzeichnungen,
-* Verbot künstlicher und massenhafter Interaktionen,
-* gemeinsame Leistungsanalyse und dokumentierte Experimente,
-* gemeinsame Hashtag-Systematik.
-
-Noch offen beziehungsweise plattformspezifisch zu prüfen sind:
-
-* konkrete API-Funktionen,
-* verfügbare Interaktionsmöglichkeiten,
-* technische Veröffentlichungsgrenzen,
-* verfügbare Leistungsdaten,
-* konkrete Kennzeichnungspflichten,
-* technische Umsetzung der plattformübergreifenden Abläufe.
+Die Details der gemeinsamen Kommentar- und Direktnachrichtenregeln, der Kennzeichnung, der Materialverwendung sowie der Fehlerkorrektur stehen jeweils in den zuständigen Abschnitten dieses Handbuchs und werden hier nicht erneut aufgelistet.
 
 19. Nächste Arbeitsschritte
 
@@ -500,5 +474,6 @@ Noch offen beziehungsweise plattformspezifisch zu prüfen sind:
 
 Version	Datum	Änderung
 1.0	04.11.2026	Erste eigenständige Fassung des Plattformhandbuchs auf Basis des bisherigen Projektstands
+1.1	04.12.2026	Doppelte Statusauflistung entfernt; Direktnachrichten-Transparenzverweis vereinheitlicht
 
 Ende des Handbuchs
