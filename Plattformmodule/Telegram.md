@@ -1,6 +1,6 @@
 Plattformmodul: Telegram
 
-Version: 1.1
+Version: 1.2
 Stand: 04.12.2026
 Status: Überarbeitet – gemeinsame Regeln auf Hauptquellen zurückgeführt; technische Prüfung offen
 Dateipfad: Plattformmodule/Telegram.md
@@ -171,7 +171,7 @@ Es dürfen keine fehlenden Telegram-Statistiken geschätzt oder als tatsächlich
 
 Bei einer fehlgeschlagenen Veröffentlichung wird ein erneuter Versuch entsprechend den festgelegten Wiederholungsregeln unternommen.
 
-Die Benachrichtigung bei wiederholtem Scheitern und die Protokollierung folgen Technische-Architektur.md, Abschnitt 12.
+Die Wiederholungsversuche und Protokollierung folgen Technische-Architektur.md, Abschnitt 12. Eine endgültig fehlgeschlagene Veröffentlichung nach ausgeschöpften Wiederholungsversuchen löst die sofortige kritische Benachrichtigung nach Betriebs-und-Sicherheitskonzept.md, Abschnitte 10.2–10.3, aus.
 
 Die technische Verarbeitung muss Idempotenz gewährleisten, damit ein erneut verarbeiteter Auftrag nicht unkontrolliert einen doppelten Beitrag erzeugt.
 
@@ -358,7 +358,7 @@ Dazu gehören:
 
 Veröffentlichte Inhalte können von anderen Redaktionen aufgegriffen werden.
 
-Die Speicherung unveröffentlichter Entwürfe richtet sich nach Technische-Architektur.md, Abschnitt 8.
+Unveröffentlichte Entwürfe verbleiben in den privaten redaktionellen Arbeitsbereichen nach Technische-Architektur.md, Abschnitt 7.4.
 
 14. Fehlerbehandlung und Ausfallsicherheit
 
@@ -383,7 +383,7 @@ Vor der Ausführung wird geprüft:
 
 Fehlgeschlagene Aufgaben werden nach definierten Regeln erneut versucht.
 
-Eskalation und Protokollierung folgen Technische-Architektur.md, Abschnitt 12.
+Wiederholungsversuche und Protokollierung folgen Technische-Architektur.md, Abschnitt 12. Die betriebliche Eskalation richtet sich nach Betriebs-und-Sicherheitskonzept.md, Abschnitt 10.
 
 15. Dringende Themen und parallele Ereignisse
 
@@ -617,5 +617,6 @@ Die Dokumentationsarbeit folgt dem Projektstand in Entwicklungsstatus.md: zuerst
 Version	Datum	Änderung
 1.0	04.11.2026	Erste eigenständige Fassung des Telegram-Plattformmoduls auf Basis des bisherigen Projektstands
 1.1	04.12.2026	Gemeinsame Regeln auf Hauptquellen zurückgeführt; Status und nächste Schritte an aktuelle Konzeptphase angepasst
+1.2	04.12.2026	Veröffentlichungsfehler und Speicherverweise auf die maßgeblichen Hauptquellen vereinheitlicht
 
 Ende des Plattformmoduls
