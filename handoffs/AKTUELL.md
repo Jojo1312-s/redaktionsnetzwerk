@@ -12,10 +12,12 @@ Der Nutzer möchte das Konzept des Redaktionsnetzwerks **gemeinsam und Schritt f
 ## Arbeitsweise
 
 - Immer nur den nächsten nötigen Schritt bearbeiten und seinen Abschluss klar benennen.
-- Vor Detailarbeit klären, welche Entscheidung oder welches Ergebnis sie für den Testlaunch ermöglicht.
+- Zuerst den bestehenden Dokumentbestand ordnen und Dopplungen sowie Widersprüche sichtbar machen.
+- Widersprüche nicht stillschweigend auflösen; gemeinsam entscheiden, welche Aussagen gelten.
+- Danach das Konzept vollständig fertigstellen. Erst anschließend beginnt die Umsetzung, sofern der Nutzer nichts anderes entscheidet.
+- Die Zahl der Redaktionen als veränderbare Projektgröße behandeln; sie begrenzt nicht automatisch die übrige Konzeptarbeit.
+- Offene Punkte aus alten Planungsdokumenten nicht ungeprüft als Pflichtumfang übernehmen. Gemeinsam klären, was zum vollständigen Konzept gehört und was ausdrücklich später kommt.
 - Ein Konzept gilt erst als fertig, wenn gemeinsam festgelegte, überprüfbare Abschlusskriterien erfüllt sind.
-- Widersprüche zwischen Dokumenten sichtbar machen und nicht stillschweigend selbst entscheiden.
-- Offene Punkte aus alten Planungsdokumenten nicht ungeprüft als Pflichtumfang übernehmen. Erst klären, was für den Testlaunch notwendig ist und was warten kann.
 - Tatsächlich implementierte oder getestete Funktionen von bloßen Konzepten und Planungen unterscheiden.
 
 ## Aktueller Stand laut Repository
@@ -28,15 +30,17 @@ Quellen: [Entwicklungsstatus](https://github.com/Jojo1312-s/redaktionsnetzwerk/b
 
 ## Bestätigte Entscheidungen aus der Zusammenarbeit
 
-- Ziel ist ein Testlaunch des Redaktionsnetzwerks, nicht nur weitere konzeptionelle Ausarbeitung ohne Endpunkt.
+- Ziel ist, das Konzept vollständig fertigzustellen, damit anschließend ein Testlaunch umgesetzt werden kann.
+- Vor der Umsetzung werden bestehende Dokumente auf Dopplungen und Widersprüche bereinigt.
+- Die Zahl der Redaktionen ist eine variable Größe und kein Grund, den übrigen Konzeptumfang vorzeitig zu verkleinern.
 - Die Arbeit soll gemeinsam und Schritt für Schritt ablaufen.
 - Der dauerhafte Handoff wird in `handoffs/AKTUELL.md` geführt.
 - **Erfolgskriterien des Testlaunchs (vom Nutzer am 04.12.2026 bestätigt):** (1) eine funktionierende Interface-App, mit der die KI-Agenten gesteuert werden können; (2) Social-Media-Aktivität der Agenten.
 
 ## Nächster Schritt
 
-**Als Nächstes den ersten Social-Media-Test eingrenzen.** Zuerst gemeinsam auswählen, auf welcher Plattform die Agentenaktivität beginnen soll. Danach legen wir Schritt für Schritt fest, welche minimale Steuerung die Interface-App bieten muss und welche Aktivität den Test belegt.
+**Ein Bestandsverzeichnis mit Zuständigkeit der Dokumente erstellen und darin Dopplungen sowie Widersprüche markieren.** Noch keine Aussagen eigenmächtig zusammenführen oder verwerfen.
 
-**Erledigt, wenn:** die erste Plattform für den Test vom Nutzer bestätigt ist.
+**Erledigt, wenn:** jedes vorhandene Dokument einem Zweck zugeordnet ist und die zu klärenden Überschneidungen und Widersprüche nachvollziehbar mit Fundstellen aufgelistet sind.
 
-Die vielen offenen Punkte im Entwicklungsstatus werden erst anschließend darauf geprüft, ob sie für diesen Testlaunch erforderlich sind oder später bearbeitet werden können.
+Danach entscheiden wir gemeinsam, welche Fassung oder Regel jeweils maßgeblich ist, bereinigen die Dokumente und arbeiten das vollständige Konzept weiter aus. Erst danach planen wir die Umsetzung.
