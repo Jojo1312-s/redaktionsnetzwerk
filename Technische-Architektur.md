@@ -1,6 +1,6 @@
 Technische Architektur
 
-Version: 1.1
+Version: 1.2
 Stand: 04.12.2026
 Status: Überarbeitet – gemeinsame technische und betriebliche Zuständigkeiten getrennt
 Dateiname: Technische-Architektur.md
@@ -486,21 +486,9 @@ Die Sicherheitsarchitektur und die Verfahren zur Erneuerung und Sperrung komprom
 
 17. Budget und Ressourcen
 
-Das geplante monatliche Gesamtbudget beträgt zunächst 40 Euro.
+Der monatliche Budgetrahmen und seine vorläufige Aufteilung sind verbindlich im Betriebs-und-Sicherheitskonzept.md, Abschnitt 16, festgehalten.
 
-Die bisherige vorläufige Aufteilung lautet:
-
-Bereich	Monatliches Budget
-Cloudhosting und Backups	15 €
-OpenAI API	20 €
-Reserve	5 €
-Gesamt	40 €
-
-Diese Aufteilung ist ein Planungsansatz und keine Garantie, dass die vollständige Architektur damit betrieben werden kann.
-
-Das Budget ist für das geplante Gesamtsystem sehr knapp.
-
-Insbesondere Medienproduktion, parallele Agentenprozesse und umfangreiche KI-Recherche können die verfügbaren Ressourcen überschreiten.
+Die technische Architektur bewertet, ob dieser Budgetrahmen für die vorgesehenen Funktionen ausreicht. Das Budget ist für das geplante Gesamtsystem sehr knapp. Insbesondere Medienproduktion, parallele Agentenprozesse und umfangreiche KI-Recherche können die verfügbaren Ressourcen überschreiten.
 
 17.1 Budgetgrenzen
 
@@ -556,5 +544,6 @@ Status: Geplante technische Zielarchitektur ist dokumentiert; eine technische Im
 Version	Datum	Änderung
 1.0	04.11.2026	Erste eigenständige Fassung der technischen Architektur auf Basis des bisherigen Projektstands
 1.1	04.12.2026	Technische Regeln von Betriebsregeln abgegrenzt; veraltete nächste Schritte ersetzt
+1.2	04.12.2026	Budgetaufteilung auf das Betriebs- und Sicherheitskonzept als maßgebliche Quelle zurückgeführt
 
 Ende des Handbuchs
