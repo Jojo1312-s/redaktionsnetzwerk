@@ -1,8 +1,8 @@
 Plattformmodul: Telegram
 
-Version: 1.0
-Stand: 04.11.2026
-Status: Redaktionelles und technisches Konzept ausgearbeitet; Implementierung offen
+Version: 1.1
+Stand: 04.12.2026
+Status: Überarbeitet – gemeinsame Regeln auf Hauptquellen zurückgeführt; technische Prüfung offen
 Dateipfad: Plattformmodule/Telegram.md
 
 ⸻
@@ -171,9 +171,7 @@ Es dürfen keine fehlenden Telegram-Statistiken geschätzt oder als tatsächlich
 
 Bei einer fehlgeschlagenen Veröffentlichung wird ein erneuter Versuch entsprechend den festgelegten Wiederholungsregeln unternommen.
 
-Bei wiederholtem Scheitern wird der Koordinationsagent informiert.
-
-Fehler und Wiederholungsversuche werden protokolliert.
+Die Benachrichtigung bei wiederholtem Scheitern und die Protokollierung folgen Technische-Architektur.md, Abschnitt 12.
 
 Die technische Verarbeitung muss Idempotenz gewährleisten, damit ein erneut verarbeiteter Auftrag nicht unkontrolliert einen doppelten Beitrag erzeugt.
 
@@ -191,48 +189,15 @@ Sie dürfen jedoch keine menschliche Identität oder persönliche menschliche Er
 
 7.2 Öffentliche Kommentare und Antworten
 
-Die Bots dürfen in ihren eigenen Diskussionsgruppen und in anderen offiziell unterstützten öffentlichen Interaktionsbereichen reagieren.
-
-Die Reaktionen müssen zum jeweiligen redaktionellen Profil passen.
-
-Sie können beispielsweise enthalten:
-
-* sachliche Informationen,
-* Quellen und Hintergrundinformationen,
-* Kontextualisierungen,
-* Korrekturen,
-* Gegenargumente.
-
-Es gilt die netzwerkweite Begrenzung:
-
-Maximal zwei eigene Antworten auf denselben externen Account unter demselben Beitrag.
-
-Danach wird die Diskussion nicht weitergeführt.
+Die gemeinsamen Regeln für öffentliche Interaktionen und Antwortgrenzen stehen in Plattformhandbuch.md, Abschnitt 9.2. Telegram-Bots reagieren nur in den eigenen Diskussionsgruppen und in weiteren Bereichen, die die offizielle Bot API tatsächlich unterstützt. Eine allgemeine Kommentarfunktion unter beliebigen fremden Kanalbeiträgen wird nicht vorausgesetzt.
 
 7.3 Direktnachrichten
 
-Für eingehende Direktnachrichten gilt die gemeinsame Netzwerkregel.
-
-Der Bot antwortet ausschließlich mit:
-
-„Vielen Dank für deine Nachricht! Dieser Account wird von einer KI verwaltet. Deine Nachricht wird an den Betreiber weitergeleitet. Er wird sich persönlich bei dir melden.“
-
-Danach findet keine weitere automatische Unterhaltung statt.
-
-Alle eingehenden Direktnachrichten werden an den Projektbetreiber weitergeleitet. Dieser erhält eine sofortige Benachrichtigung.
-
-Ein Bot kann einem Nutzer grundsätzlich keine private Unterhaltung beginnen, solange dieser nicht zuvor den Bot gestartet oder anderweitig eine entsprechende Interaktion ermöglicht hat.
+Die gemeinsame Antwort- und Weiterleitungsregel steht in Plattformhandbuch.md, Abschnitt 9.3. Telegram-Bots können eine private Unterhaltung grundsätzlich erst beginnen, nachdem ein Nutzer den Bot gestartet oder anderweitig eine Interaktion ermöglicht hat. Die konkrete Weiterleitung muss technisch verfügbar und eingerichtet sein.
 
 7.4 Öffentliche Fragen als Themenquelle
 
-Öffentliche Fragen und Kommentare können neue redaktionelle Themen anregen.
-
-Die Redaktion darf das Thema eigenständig recherchieren und aufgreifen.
-
-Der ursprüngliche Kommentar darf nicht zitiert oder reproduziert werden, auch nicht in anonymisierter Form.
-
-Die Identität und persönliche Daten der kommentierenden Person dürfen nicht offengelegt werden.
-
+Öffentliche Fragen können nach den gemeinsamen Regeln in Plattformhandbuch.md, Abschnitt 9.4 Themen anregen. Dieses Telegram-Modul ergänzt keine abweichende Regel.
 8. Diskussionsgruppen und Moderation
 
 8.1 Verknüpfte Diskussionsgruppen
@@ -393,7 +358,7 @@ Dazu gehören:
 
 Veröffentlichte Inhalte können von anderen Redaktionen aufgegriffen werden.
 
-Unveröffentlichte Entwürfe werden nicht automatisch zentral gespeichert. Sie verbleiben grundsätzlich in den privaten redaktionellen Arbeitsbereichen.
+Die Speicherung unveröffentlichter Entwürfe richtet sich nach Technische-Architektur.md, Abschnitt 8.
 
 14. Fehlerbehandlung und Ausfallsicherheit
 
@@ -418,9 +383,7 @@ Vor der Ausführung wird geprüft:
 
 Fehlgeschlagene Aufgaben werden nach definierten Regeln erneut versucht.
 
-Bei wiederholtem Scheitern erfolgt eine Benachrichtigung des Koordinationsagenten.
-
-Alle relevanten Vorgänge werden protokolliert.
+Eskalation und Protokollierung folgen Technische-Architektur.md, Abschnitt 12.
 
 15. Dringende Themen und parallele Ereignisse
 
@@ -564,11 +527,7 @@ Direktnachrichten werden an den Projektbetreiber weitergeleitet und nicht mit de
 
 20.2 Kommentare und Moderationsdaten
 
-Personenbezogene Daten aus Kommentaren und Moderationsvorgängen werden grundsätzlich höchstens eine Woche gespeichert.
-
-Danach werden sie automatisch gelöscht oder irreversibel anonymisiert.
-
-Gesetzlich erforderliche Aufbewahrungspflichten können eine gesonderte Behandlung notwendig machen.
+Aufbewahrungsfristen und Löschung personenbezogener Kommentar- und Moderationsdaten richten sich nach Betriebs-und-Sicherheitskonzept.md, Abschnitt 11.3.
 
 20.3 Veröffentlichte Inhalte
 
@@ -648,50 +607,15 @@ Die jeweils aktuellen Anforderungen der Telegram Bot API müssen vor der Impleme
 
 23. Aktueller Stand
 
-Status: Telegram-Konzept ausgearbeitet; technische Umsetzung offen.
-
-Bereits konzeptionell festgelegt sind:
-
-* sechs öffentliche Kanäle,
-* sechs Bots,
-* sechs verknüpfte öffentliche Diskussionsgruppen,
-* Eigentümerschaft des Projektbetreibers,
-* gemeinsame technische Infrastruktur,
-* sechs individuelle Bot-Tokens,
-* ein gemeinsamer Webhook-Dienst,
-* zentrale Aufgabenverarbeitung,
-* PostgreSQL und gemeinsames Medienarchiv,
-* autonome Veröffentlichungen nach Redaktionskalender,
-* Fehlerbehandlung und Schutz vor Doppelveröffentlichungen,
-* öffentliche Interaktionen im Rahmen der offiziellen Bot API,
-* keine menschliche Nachahmung,
-* standardisierte DM-Antwort,
-* autonome Moderation der eigenen Diskussionsgruppen,
-* netzwerkweiter Inhaltsfilter als Ziel,
-* zentrale Themenbeobachtung durch den Koordinationsagenten,
-* Archivierung veröffentlichter Inhalte,
-* Umfragen und wiederkehrende Formate,
-* kontrollierte Wiederherstellung nach Ausfällen,
-* drei Verarbeitungsprioritäten,
-* gemeinsames Hashtag-System,
-* Telegram-spezifischer Not-Aus,
-* eine Woche Aufbewahrung personenbezogener Kommentar- und Moderationsdaten als Grundregel.
-
-Die technische Implementierung ist noch nicht abgeschlossen.
+Telegram-Grundkonzept dokumentiert; technische Integration nicht nachgewiesen. Die offenen Telegram-spezifischen Entscheidungen stehen in Abschnitt 22. Gemeinsame Regeln werden in den jeweiligen Hauptquellen gepflegt.
 
 24. Nächste Arbeitsschritte
 
-1. Diese Datei als Plattformmodule/Telegram.md in Git übernehmen.
-2. Die offenen technischen Entscheidungen anhand der aktuellen Telegram Bot API prüfen.
-3. Die benötigten Bots, Kanäle und Gruppen organisatorisch vorbereiten.
-4. Die gemeinsame Webhook- und Warteschlangenarchitektur entwerfen.
-5. Die Telegram-Integration zunächst mit einem einzelnen Test-Bot erproben.
-6. Nach erfolgreichem Test die übrigen fünf Bots integrieren.
-7. Not-Aus, Fehlerbehandlung, Moderation und Wiederanlauf testen.
-
+Die Dokumentationsarbeit folgt dem Projektstand in Entwicklungsstatus.md: zuerst das Gesamtkonzept bereinigen und vervollständigen, danach technische Anforderungen und aktuelle Bot-API-Funktionen prüfen. Die Telegram-spezifischen Prüfaufträge stehen in Abschnitt 22.
 25. Änderungsprotokoll
 
 Version	Datum	Änderung
 1.0	04.11.2026	Erste eigenständige Fassung des Telegram-Plattformmoduls auf Basis des bisherigen Projektstands
+1.1	04.12.2026	Gemeinsame Regeln auf Hauptquellen zurückgeführt; Status und nächste Schritte an aktuelle Konzeptphase angepasst
 
 Ende des Plattformmoduls
