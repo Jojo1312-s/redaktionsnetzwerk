@@ -1,8 +1,8 @@
 Plattformmodul: Snapchat
 
-Version: 1.0
-Stand: 04.11.2026
-Status: Grundkonzept dokumentiert – technische und plattformspezifische Detailentscheidungen teilweise offen
+Version: 1.1
+Stand: 04.12.2026
+Status: Überarbeitet – gemeinsame Regeln auf Hauptquellen zurückgeführt; technische Prüfung offen
 
 ⸻
 
@@ -65,9 +65,9 @@ Noch offen:
 
 4. Redaktionelle Nutzung der sechs Accounts
 
-4.1 Bewegungsmedium
+Die Aufgaben, Schwerpunkte und allgemeinen Grenzen der sechs redaktionellen Identitäten stehen im Redaktionshandbuch.md. Die folgenden Listen enthalten nur mögliche Formatadaptionen für Snapchat; sie ergänzen die Profile und beschließen keine neuen redaktionellen Regeln.
 
-Schwerpunkt: soziale Bewegungen, Initiativen, Organisationen und gesellschaftliches Engagement.
+4.1 Bewegungsmedium
 
 Mögliche Snapchat-Formate:
 
@@ -78,11 +78,7 @@ Mögliche Snapchat-Formate:
 * dokumentarische Story-Sequenzen
 * Zusammenfassungen öffentlicher Aktionen
 
-Die Inhalte sollen Menschen, ihre Anliegen und ihre tatsächliche Arbeit sichtbar machen.
-
 4.2 Protestmedium
-
-Schwerpunkt: aktuelle Proteste, Demonstrationen und gesellschaftliche Konflikte.
 
 Mögliche Formate:
 
@@ -92,11 +88,7 @@ Mögliche Formate:
 * kurze Erklärungen zu Protestforderungen
 * visuelle Dokumentation öffentlicher Ereignisse
 
-Die dokumentarische Authentizität steht im Vordergrund. Aufnahmen dürfen nicht so bearbeitet werden, dass ein falscher Eindruck vom tatsächlichen Ablauf entsteht.
-
 4.3 Aktivistische Community
-
-Schwerpunkt: öffentliche Beteiligungsmöglichkeiten, Initiativen, Veranstaltungen und politische Bildung.
 
 Mögliche Formate:
 
@@ -107,11 +99,7 @@ Mögliche Formate:
 * Hinweise auf Beteiligungsmöglichkeiten
 * niedrigschwellige Informationssequenzen
 
-Die Inhalte sollen zugänglich, verständlich und gemeinschaftsorientiert sein.
-
 4.4 Satiremedium
-
-Schwerpunkt: politische Satire, Memes und humoristische Gesellschaftskritik.
 
 Mögliche Formate:
 
@@ -122,11 +110,7 @@ Mögliche Formate:
 * Collagen und Montagen
 * Adaptionen aktueller Internetformate
 
-Satire muss als solche erkennbar bleiben. Erfundenes Material darf nicht als echte dokumentarische Aufnahme ausgegeben werden.
-
 4.5 Jugendkulturmedium
-
-Schwerpunkt: Popkultur, Jugendkultur, Musik, Internetkultur und gesellschaftliche Trends.
 
 Mögliche Formate:
 
@@ -137,11 +121,7 @@ Mögliche Formate:
 * Streetwear- und Subkulturbeiträge
 * experimentelle Videoformate
 
-Die Sprache und Gestaltung sollen zeitgemäß sein, ohne künstlich jugendliche Ausdrucksweisen zu imitieren.
-
 4.6 Dokumentation & Trends
-
-Schwerpunkt: Beobachtung gesellschaftlicher Entwicklungen und Alltagskultur mithilfe zeitgemäßer visueller Formate.
 
 Mögliche Formate:
 
@@ -152,7 +132,6 @@ Mögliche Formate:
 * kurze Alltagsdokumentationen
 * dokumentarische Zusammenstellungen
 
-Dieses Medium dokumentiert Realität und nutzt Trends als Darstellungsform. Es ist vom Satiremedium zu unterscheiden.
 
 5. Formate und Gestaltung
 
@@ -220,78 +199,27 @@ Dabei gilt:
 
 7. Veröffentlichungsplanung
 
-Snapchat wird in den zentralen Redaktionskalender eingebunden.
-
-Der Kalender berücksichtigt:
-
-* zuständige redaktionelle Identität
-* Thema und Format
-* Produktionsstatus
-* geplanten Veröffentlichungstermin
-* tatsächlichen Veröffentlichungszeitpunkt
-* gegebenenfalls parallele Veröffentlichungen auf anderen Plattformen
-* notwendige Freigaben
-
-Die Veröffentlichung kann autonom erfolgen, soweit sie innerhalb der festgelegten Autonomie- und Freigaberegeln liegt.
-
-Der Koordinator kann Veröffentlichungen nach Dringlichkeit, gesellschaftlicher Relevanz und Plattformbezug priorisieren. Verschiebungen werden dokumentiert und den betroffenen Identitäten mitgeteilt.
-
-Die technische Umsetzung der Snapchat-Terminplanung ist noch offen.
+Die plattformübergreifende Kalenderplanung, Priorisierung und Verschiebung von Beiträgen sind in Plattformhandbuch.md, Abschnitt 7, festgelegt. Autonomie- und Freigabegrenzen stehen im Betriebs-und-Sicherheitskonzept.md, Abschnitt 4. Dieses Modul ergänzt nur Snapchat-spezifische Planungsfunktionen; die Terminplanung über offizielle Snapchat-Funktionen ist noch zu prüfen.
 
 8. Interaktion und Kommunikation
 
-Für Snapchat gelten die netzwerkweiten Interaktionsregeln.
+Die gemeinsamen Regeln für Transparenz, Kommentare, Direktnachrichten und öffentliche Fragen stehen in Plattformhandbuch.md, Abschnitt 9.
 
 8.1 Grundsatz
 
-Keine menschliche Nachahmung in Interaktion.
-
-Die KI darf nicht vorgeben, ein Mensch zu sein. Sie darf keine persönlichen Erlebnisse, Gefühle oder Erfahrungen erfinden.
-
-Interaktionen müssen erkennbar aus der jeweiligen redaktionellen Identität und dem jeweiligen Inhalt hervorgehen.
+Für alle Interaktionen gilt das Prinzip „Keine menschliche Nachahmung“ aus Plattformhandbuch.md, Abschnitt 9.1.
 
 8.2 Öffentliche Interaktionen
 
-Öffentliche Reaktionen und Interaktionen sind nur zulässig, soweit sie von den offiziellen Plattformfunktionen und der technischen Integration unterstützt werden.
-
-Dabei gelten:
-
-* keine künstliche Reichweitensteigerung
-* kein Spam oder massenhaftes Interagieren
-* keine erfundenen persönlichen Erfahrungen
-* keine automatisierte Scheindiskussion
-* maximal zwei eigene Antworten an denselben externen Account unter einem Beitrag
-
-Nach zwei Antworten wird die Diskussion beendet.
+Öffentliche Interaktionen sind nur im Rahmen offizieller Snapchat-Funktionen möglich. Die gemeinsamen Inhalts- und Antwortgrenzen stehen in Plattformhandbuch.md, Abschnitt 9.2. Funktionsumfang und Automatisierbarkeit sind noch offen.
 
 8.3 Private Nachrichten
 
-Für eingehende Direktnachrichten gilt grundsätzlich die netzwerkweit festgelegte Antwort:
-
-„Vielen Dank für deine Nachricht! Dieser Account wird von einer KI verwaltet. Deine Nachricht wird an den Betreiber weitergeleitet. Er wird sich persönlich bei dir melden.“
-
-Ob Snapchat die dafür erforderlichen Funktionen über offizielle Schnittstellen bereitstellt und eine automatisierte Verarbeitung erlaubt, ist offen.
-
-Es wird keine nicht vorhandene Nachrichtenfunktion vorausgesetzt.
-
-Wenn eine Weiterleitung technisch nicht möglich ist, darf nicht der Eindruck entstehen, eine Nachricht sei erfolgreich an den Betreiber übermittelt worden.
+Die gemeinsame Direktnachrichtenregel steht in Plattformhandbuch.md, Abschnitt 9.3. Snapchat-Funktionen für private Nachrichten sind nicht bestätigt und werden nicht vorausgesetzt. Es darf keine erfolgreiche Weiterleitung behauptet werden, solange sie technisch nicht belegt ist.
 
 9. Moderation
 
-Die Moderation richtet sich nach den allgemeinen Regeln des Betriebs- und Sicherheitskonzepts.
-
-Vorgesehen sind:
-
-* Erkennung und Entfernung von Spam
-* Erkennung offensichtlicher Betrugsversuche
-* Bearbeitung eindeutiger Regelverstöße
-* Dokumentation von Moderationsentscheidungen
-* Weiterleitung unklarer Fälle
-* nachvollziehbare Protokollierung von Ursache, Maßnahme und Zeitpunkt
-
-Die konkreten Moderationsmöglichkeiten von Snapchat müssen vor der Implementierung geprüft werden.
-
-Automatisierte Moderation darf nur über offiziell unterstützte Funktionen erfolgen.
+Die Zuständigkeiten und Grenzen der Moderation stehen im Betriebs-und-Sicherheitskonzept.md und Plattformhandbuch.md, Abschnitt 9. Dieses Modul dokumentiert nur, welche Moderationsaktionen offizielle Snapchat-Funktionen tatsächlich unterstützen; diese Funktionen sind in Abschnitt 10 zu prüfen.
 
 10. API und technische Integration
 
@@ -354,90 +282,19 @@ Die Analyse unterscheidet weiterhin zwischen gesellschaftlicher Relevanz und Rei
 
 12. Urheberrecht und Quellen
 
-Für Snapchat gilt das netzwerkweite Prinzip:
-
-Sharing statt Erfinden!
-
-Priorität haben:
-
-1. eigene reale Aufnahmen
-2. reales Material von Initiativen, Medien und Beteiligten mit geklärten Nutzungsrechten
-3. lizenzierte Archivmaterialien
-4. KI-generierte Illustrationen und Grafiken
-5. fotorealistische KI-Darstellungen als letzte Möglichkeit
-
-Vor jeder Veröffentlichung müssen Quelle, Urheber, Kontext und Nutzungsrechte geprüft werden.
-
-Besonders zu beachten sind:
-
-* Musikrechte
-* Bild- und Videorechte
-* Rechte an fremden Ausschnitten
-* Persönlichkeitsrechte
-* Aufnahmen von Demonstrationen und öffentlichen Veranstaltungen
-* Zitat- und Bearbeitungsrechte
-* Lizenzbedingungen verwendeter Archivmaterialien
-
-Öffentliche Auffindbarkeit eines Inhalts bedeutet nicht, dass er frei weiterverwendet werden darf.
-
-Bei ungeklärten Rechten wird nicht veröffentlicht.
+Die verbindliche Materialreihenfolge und die Regeln zu Quellen, Urheberschaft und Nutzungsrechten stehen in Projektgrundlage.md, Abschnitt 6, sowie Plattformhandbuch.md, Abschnitt 15. Snapchat-spezifische Rechtefragen – insbesondere Musik und fremde Medien – sind vor einer Nutzung zu prüfen. Ungeklärte Rechte verhindern eine Veröffentlichung.
 
 13. KI-generierte Inhalte und Kennzeichnung
 
-Die allgemeinen Regeln zur Kennzeichnung von KI-Inhalten gelten auch für Snapchat.
-
-Es erfolgt keine freiwillige pauschale Kennzeichnung des gesamten Accounts als KI-verwaltet, sofern dies nicht rechtlich oder durch Plattformregeln vorgeschrieben ist.
-
-Davon unberührt bleiben Kennzeichnungspflichten für konkrete Inhalte.
-
-Insbesondere gilt:
-
-* KI-generierte Illustrationen dürfen nicht als echte dokumentarische Aufnahmen ausgegeben werden.
-* Synthetische oder realistisch veränderte Inhalte müssen entsprechend den geltenden Anforderungen gekennzeichnet werden.
-* Satire und Parodie dürfen keine irreführende Tatsachenbehauptung erzeugen.
-* Rechtlich oder plattformseitig vorgeschriebene Kennzeichnungen werden umgesetzt.
-
-Die aktuellen Snapchat-Regeln zur Kennzeichnung synthetischer und veränderter Inhalte müssen vor der technischen Umsetzung geprüft werden.
+Die allgemeinen Transparenz-, Quellen- und Kennzeichnungsregeln stehen in Projektgrundlage.md, Abschnitt 6, sowie Plattformhandbuch.md, Abschnitte 14–15. Für Snapchat müssen die konkreten geltenden Kennzeichnungspflichten vor der technischen Umsetzung anhand offizieller Vorgaben geprüft werden. Vorgeschriebene Kennzeichnungen sind einzuhalten; synthetisches Material darf nicht als dokumentarisches Original erscheinen.
 
 14. Datenschutz und Archivierung
 
-Die allgemeinen Datenschutzregeln des Netzwerks gelten.
-
-Es werden nur Daten gespeichert, die für redaktionelle Arbeit, Moderation, Sicherheit, technische Nachvollziehbarkeit und Leistungsanalyse erforderlich sind.
-
-Das Archiv soll veröffentlichte Inhalte und ihre Entstehung nachvollziehbar dokumentieren:
-
-* veröffentlichte Inhalte
-* zugehörige Medien
-* Veröffentlichungstermin
-* verantwortliche redaktionelle Identität
-* Quellen und Rechteinformationen
-* Veröffentlichungslinks und IDs, sofern verfügbar
-* Korrekturen und Änderungshistorie
-* Rücknahmen
-* verfügbare Leistungsdaten
-
-Persönliche Daten von Nutzenden werden nicht unnötig gespeichert oder zwischen redaktionellen Identitäten geteilt.
-
-Für Speicherung und Löschung personenbezogener Daten gelten die allgemeinen Vorgaben des Betriebs- und Sicherheitskonzepts.
+Datenminimierung, Aufbewahrung, Zugriff und Löschung sind im Betriebs-und-Sicherheitskonzept.md, Abschnitte 11–12, verbindlich geregelt. Technische Speicherung folgt Technische-Architektur.md. Dieses Modul ergänzt nur Snapchat-spezifische IDs, Links und verfügbare Kennzahlen, soweit sie für den Betrieb erforderlich sind.
 
 15. Fehlerbehandlung und Ausfallsicherheit
 
-Die Snapchat-Integration muss in die zentrale Fehler- und Warteschlangenverwaltung eingebunden werden.
-
-Vorgesehen sind:
-
-* Protokollierung fehlgeschlagener Veröffentlichungen
-* kontrollierte Wiederholungsversuche
-* Vermeidung doppelter Veröffentlichungen
-* Benachrichtigung des Koordinators bei wiederholten Fehlern
-* Erhalt geplanter Veröffentlichungen während technischer Ausfälle
-* Prüfung wartender Veröffentlichungen nach Wiederherstellung
-* Dokumentation des tatsächlichen Veröffentlichungsstatus
-
-Ein fehlgeschlagener Upload darf nicht als erfolgreiche Veröffentlichung behandelt werden.
-
-Bei wiederholten Fehlern oder einer Störung der Plattformintegration wird der Betreiber entsprechend den festgelegten Dringlichkeitsstufen informiert.
+Die gemeinsame Warteschlangen-, Wiederholungs- und Doppelveröffentlichungslogik steht in Technische-Architektur.md, Abschnitt 12. Betriebliche Eskalationen und Benachrichtigungen stehen im Betriebs-und-Sicherheitskonzept.md. Dieses Modul ergänzt nur Snapchat-spezifische API-Fehler und Uploadgrenzen.
 
 16. Snapchat-spezifischer Not-Aus
 
@@ -490,41 +347,17 @@ Diese Punkte werden nicht als bereits beschlossene Funktionen behandelt.
 
 18. Umsetzungsstatus
 
-Konzeptionell festgelegt:
-
-* Snapchat ist eine der fünf vorgesehenen Plattformen.
-* Sechs eigenständige redaktionelle Accounts sind vorgesehen.
-* Die Accounts folgen den sechs redaktionellen Identitäten.
-* Die gemeinsame redaktionelle und technische Infrastruktur wird genutzt.
-* Veröffentlichungen werden in den zentralen Redaktionskalender eingebunden.
-* Die netzwerkweiten Regeln zu Autonomie, Interaktion, Transparenz, Datenschutz, Quellen und Not-Aus gelten.
-
-Noch nicht umgesetzt beziehungsweise geprüft:
-
-* Einrichtung der Accounts
-* API-Integration
-* technische Kontoverwaltung
-* automatisierte Veröffentlichungen
-* automatisierte Interaktionsverarbeitung
-* Kennzahlenabruf
-* konkrete Produktions- und Veröffentlichungsworkflows
+Status: Snapchat-Grundkonzept dokumentiert; technische Integration nicht nachgewiesen. Die offenen plattformspezifischen Fragen stehen in Abschnitt 17. Gemeinsame Regeln werden in den Hauptquellen gepflegt.
 
 19. Nächste Schritte
 
-1. Aktuelle offizielle Snapchat-Dokumentation auswerten.
-2. Verfügbare offizielle Schnittstellen und deren Voraussetzungen prüfen.
-3. Konten- und Berechtigungsmodell festlegen.
-4. Veröffentlichungsworkflow technisch spezifizieren.
-5. Interaktions- und Moderationsmöglichkeiten prüfen.
-6. Kennzahlen und API-Einschränkungen festlegen.
-7. Medienworkflow für vertikale Kurzformate definieren.
-8. Snapchat-Adapter in die zentrale Architektur einordnen.
-9. Nach technischer Prüfung die offenen Punkte versioniert ergänzen.
+Die aktuelle Dokumentationsarbeit besteht darin, dieses Modul mit den gemeinsamen Hauptquellen abzugleichen und nur Snapchat-spezifische Anforderungen festzuhalten. Die technischen Prüfaufträge aus Abschnitt 17 werden nach Abschluss des Konzepts bearbeitet.
 
 20. Änderungs- und Erweiterungsprotokoll
 
 Version	Datum	Änderung
 1.0	04.11.2026	Erstfassung des Snapchat-Plattformmoduls
+1.1	04.12.2026	Gemeinsame Profile und Regeln auf Hauptquellen zurückgeführt; status- und roadmap-Dopplungen gekürzt
 
 Bestandsschutz: Dieses Dokument ergänzt die bestehenden Projekt- und Plattformgrundlagen. Es verändert keine bestehenden Originaldokumente. Neue Entscheidungen werden als versionierte Ergänzungen dokumentiert. Abweichungen von bereits beschlossenen Netzwerkregeln müssen ausdrücklich begründet und bestätigt werden.
 

@@ -1,8 +1,8 @@
 Plattformmodul: TikTok
 
-Version: 1.0
-Stand: 04.11.2026
-Status: Grundkonzept; plattformspezifische Ausarbeitung und technische Prüfung offen
+Version: 1.2
+Stand: 04.12.2026
+Status: Überarbeitet – gemeinsame Regeln auf Hauptquellen zurückgeführt; technische Prüfung offen
 Dateipfad: Plattformmodule/TikTok.md
 
 ⸻
@@ -59,13 +59,7 @@ Die genaue Einrichtung der Accounts, ihre Namen und ihre organisatorische Verwal
 
 4. Redaktionelle Nutzung
 
-TikTok wird als Veröffentlichungs- und Kommunikationsplattform genutzt.
-
-Die redaktionelle Grundlage eines Inhalts entsteht unabhängig von TikTok. Anschließend wird entschieden, ob und in welcher Form eine Veröffentlichung auf der Plattform sinnvoll ist.
-
-Nicht jeder redaktionelle Inhalt muss auf TikTok erscheinen.
-
-Die Inhalte müssen zum jeweiligen redaktionellen Profil passen.
+Die Aufgaben, Schwerpunkte und allgemeinen Grenzen der sechs redaktionellen Identitäten stehen im Redaktionshandbuch.md. Die folgenden Listen enthalten nur mögliche Formatadaptionen für TikTok; sie ergänzen die Profile und beschließen keine neuen redaktionellen Regeln.
 
 4.1 Bewegungsmedium
 
@@ -77,8 +71,6 @@ Mögliche TikTok-Formate:
 * Hintergrundinformationen zu sozialen Bewegungen,
 * visuelle Dokumentationen von Veranstaltungen.
 
-Authentisches Material und die Perspektiven der Beteiligten stehen im Mittelpunkt.
-
 4.2 Protestmedium
 
 Mögliche TikTok-Formate:
@@ -88,8 +80,6 @@ Mögliche TikTok-Formate:
 * dokumentarische Ereigniszusammenfassungen,
 * Informationen zu Protesten und gesellschaftlichen Konflikten,
 * visuelle Einordnung aktueller Ereignisse.
-
-Die unmittelbare Dokumentation steht im Mittelpunkt.
 
 4.3 Aktivistische Community
 
@@ -101,8 +91,6 @@ Mögliche TikTok-Formate:
 * Rückblicke auf gemeinschaftliche Aktivitäten,
 * Informationen zu öffentlichen Beteiligungsmöglichkeiten.
 
-Die Inhalte sollen zugänglich und verständlich sein.
-
 4.4 Satiremedium
 
 Mögliche TikTok-Formate:
@@ -113,8 +101,6 @@ Mögliche TikTok-Formate:
 * humoristische Reaktionen auf aktuelle Ereignisse,
 * Adaptionen geeigneter Internetformate.
 
-Die satirische Aussage muss erkennbar bleiben. Satirische Darstellungen dürfen nicht unkenntlich als dokumentarische Tatsachenbehauptungen erscheinen.
-
 4.5 Jugendkulturmedium
 
 Mögliche TikTok-Formate:
@@ -124,8 +110,6 @@ Mögliche TikTok-Formate:
 * Trends und kulturelle Ausdrucksformen,
 * Streetwear und Subkulturen,
 * Einordnung aktueller Internetkultur.
-
-Die Inhalte sollen neugierig, kreativ und nah an aktuellen kulturellen Entwicklungen sein, ohne belehrend aufzutreten.
 
 4.6 Dokumentation & Trends
 
@@ -138,9 +122,6 @@ Mögliche TikTok-Formate:
 * Adaptionen aktueller Trendformate,
 * dokumentarische Kurzkommentare.
 
-Die Darstellung soll unmittelbar, authentisch und beobachtend wirken.
-
-Abgrenzung zum Satiremedium: Dokumentation & Trends dokumentiert Realität und nutzt Trends als Darstellungsform. Das Satiremedium erzeugt eigenständige satirische Inhalte.
 
 5. Video- und Medienproduktion
 
@@ -159,41 +140,11 @@ Die technische Produktionsarchitektur wird im Technische-Architektur.md beschrie
 
 5.1 Plattformadaption
 
-Vor einer Veröffentlichung müssen Inhalte an die technischen und gestalterischen Anforderungen von TikTok angepasst werden.
+Die allgemeinen Anforderungen an die Plattformadaption stehen in Plattformhandbuch.md, Abschnitt 5. TikTok-spezifische Grenzwerte für Seitenverhältnis, Auflösung, Videolänge, Format, Größe, Bildrate, Ton und Untertitel sind anhand der offiziellen Dokumentation noch zu prüfen und werden erst danach als konkrete Vorgaben ergänzt.
 
-Zu prüfen sind insbesondere:
+5.2 Materialverwendung
 
-* Seitenverhältnis,
-* Auflösung,
-* Videolänge,
-* Dateiformat,
-* Dateigröße,
-* Bildrate,
-* Ton und Audio,
-* Untertitel,
-* Textgestaltung,
-* Beschreibungen,
-* Hashtags.
-
-Die jeweils aktuellen technischen Grenzwerte müssen vor der Implementierung anhand der offiziellen TikTok-Dokumentation geprüft werden.
-
-5.2 Vorhandenes Material
-
-Das Netzwerk bevorzugt authentisches vorhandenes Material.
-
-Die Grundregel lautet:
-
-Sharing statt Erfinden.
-
-Für TikTok bedeutet das insbesondere:
-
-1. Eigene authentische Aufnahmen bevorzugen.
-2. Echtes Material anderer Urheber nur mit geklärten Rechten verwenden.
-3. Geeignetes und lizenziertes Archivmaterial nutzen.
-4. KI-generierte Illustrationen und Grafiken ergänzend einsetzen.
-5. Fotorealistische KI-Darstellungen nur als letzte Möglichkeit verwenden.
-
-Synthetische oder illustrative Darstellungen dürfen nicht als echte dokumentarische Aufnahmen ausgegeben werden.
+Die verbindliche Materialreihenfolge und die Regeln zu Quellen, Urheberschaft und Nutzungsrechten stehen in Projektgrundlage.md, Abschnitt 6, sowie Plattformhandbuch.md, Abschnitt 15. TikTok-spezifische Rechtefragen, insbesondere zu Musik und Sounds, werden in Abschnitt 6 dieses Moduls festgehalten. Ungeklärte Rechte verhindern eine Veröffentlichung.
 
 6. Trends und Plattformkultur
 
@@ -235,85 +186,23 @@ Die konkrete Nutzung kommerzieller und nichtkommerzieller Musik sowie die entspr
 
 7. Veröffentlichungsstrategie
 
-Die TikTok-Veröffentlichungen werden in den zentralen Redaktionskalender eingebunden.
-
-Die jeweilige Redaktion entscheidet über den Inhalt und seine redaktionelle Perspektive.
-
-Der Koordinationsagent übernimmt die organisatorische Abstimmung und berücksichtigt:
-
-* geplante Veröffentlichungen,
-* aktuelle Ereignisse,
-* Dringlichkeit,
-* redaktionelle Überschneidungen,
-* Veröffentlichungen anderer Plattformen,
-* verfügbare Leistungsdaten.
-
-Dringende Ereignisse können reguläre Veröffentlichungen zeitlich verdrängen.
-
-Verschobene Beiträge sollen nach Möglichkeit erhalten bleiben und neu eingeplant werden.
-
-7.1 Automatisierte Veröffentlichung
-
-Eine automatisierte Veröffentlichung ist grundsätzlich vorgesehen, sofern TikTok sie über offizielle und für das Projekt zugelassene Schnittstellen ermöglicht.
-
-Die konkrete technische Möglichkeit, notwendige Berechtigungen und mögliche Einschränkungen sind noch zu prüfen.
-
-Es werden keine inoffiziellen Clients oder nicht autorisierten Workarounds eingesetzt.
+Die gemeinsame Kalenderplanung, Priorisierung und Verschiebung von Beiträgen sind in Plattformhandbuch.md, Abschnitt 7, geregelt. Dieses Modul ergänzt nur TikTok-spezifische Planungsgrenzen; die technische Terminplanung ist noch zu prüfen.
 
 8. Interaktionen
 
-8.1 Grundprinzip
-
-Für TikTok gilt das netzwerkweite Prinzip:
-
-Keine menschliche Nachahmung in Interaktion.
-
-Die Agenten dürfen redaktionell Stellung beziehen, Informationen bereitstellen und sachlich auf öffentliche Diskussionen reagieren.
-
-Sie dürfen nicht vortäuschen, menschliche Personen zu sein oder persönliche menschliche Erfahrungen zu besitzen.
+Die netzwerkweiten Interaktionsregeln stehen in Plattformhandbuch.md, Abschnitt 9. Sie regeln Kommentare, Direktnachrichten, Transparenz, Quellen aus öffentlichen Diskussionen und den Schutz kommentierender Personen.
 
 8.2 Kommentare
 
-Öffentliche Kommentare und Antworten sind im Rahmen der offiziell unterstützten Plattformfunktionen vorgesehen.
-
-Kommentare müssen:
-
-* zum jeweiligen redaktionellen Profil passen,
-* einen eigenen Informations- oder Diskussionswert besitzen,
-* nachvollziehbar und sachlich sein,
-* bei Tatsachenbehauptungen auf überprüfbaren Informationen beruhen.
-
-Es gilt die netzwerkweite Begrenzung:
-
-Maximal zwei eigene Antworten auf denselben externen Account unter demselben Beitrag.
-
-Danach wird die Diskussion nicht weitergeführt.
-
-Ob und in welchem Umfang Kommentare und Antworten automatisiert über offizielle TikTok-Schnittstellen möglich sind, ist noch zu prüfen.
+Die inhaltlichen Regeln und die Begrenzung auf zwei eigene Antworten sind in Plattformhandbuch.md, Abschnitt 9.2, festgelegt. Ob und in welchem Umfang TikTok diese Aktionen über offizielle Schnittstellen unterstützt, ist noch zu prüfen.
 
 8.3 Direktnachrichten
 
-Für eingehende Direktnachrichten gilt die gemeinsame Netzwerkregel.
-
-Es wird ausschließlich folgende standardisierte Antwort verwendet:
-
-„Vielen Dank für deine Nachricht! Dieser Account wird von einer KI verwaltet. Deine Nachricht wird an den Betreiber weitergeleitet. Er wird sich persönlich bei dir melden.“
-
-Danach findet keine weitere automatische Unterhaltung statt.
-
-Eingehende Direktnachrichten werden an den Projektbetreiber weitergeleitet. Dieser erhält eine sofortige Benachrichtigung.
-
-Die technische Möglichkeit und die Berechtigungen für diese Weiterleitung müssen geprüft werden.
+Die standardisierte Antwort, Weiterleitung und Grenze gegen automatische Privatgespräche stehen in Plattformhandbuch.md, Abschnitt 9.3. Verfügbarkeit und Berechtigungen bei TikTok sind noch zu prüfen; es wird keine nicht bestätigte Funktion vorausgesetzt.
 
 8.4 Öffentliche Kommentare als Themenquelle
 
-Öffentliche Fragen und Kommentare können neue redaktionelle Themen anregen.
-
-Die Redaktion darf das Thema eigenständig aufgreifen und recherchieren.
-
-Der ursprüngliche Kommentar darf nicht zitiert oder reproduziert werden, auch nicht in anonymisierter Form.
-
-Die Identität und persönliche Daten der kommentierenden Person dürfen nicht offengelegt werden.
+Die netzwerkweite Regel steht in Plattformhandbuch.md, Abschnitt 9.4. TikTok-spezifische technische Möglichkeiten werden erst nach Prüfung offizieller Funktionen ergänzt.
 
 9. Account- und Rechteverwaltung
 
@@ -364,13 +253,7 @@ Die redaktionelle Logik bleibt von der technischen Plattformanbindung getrennt.
 
 10.2 Fehlerbehandlung
 
-Fehlgeschlagene Veröffentlichungen müssen nachvollziehbar protokolliert werden.
-
-Wiederholungsversuche dürfen keine doppelten Veröffentlichungen erzeugen.
-
-Bei wiederholtem Scheitern wird der Koordinationsagent informiert.
-
-Die konkrete technische Umsetzung ist noch offen.
+Die gemeinsame technische Fehlerbehandlung steht in Technische-Architektur.md, Abschnitt 12. Kritische Ereignisse und Benachrichtigungen sind in Betriebs-und-Sicherheitskonzept.md, Abschnitt 10, geregelt. Dieses Modul ergänzt nur TikTok-spezifische API-Fehler und technische Besonderheiten.
 
 11. Leistungsanalyse
 
@@ -423,33 +306,11 @@ Hashtags sollen der thematischen Einordnung und Auffindbarkeit dienen und nicht 
 
 13. Transparenz und Kennzeichnung
 
-Für TikTok gelten die gemeinsamen Transparenzregeln des Netzwerks.
-
-Eine freiwillige allgemeine Kennzeichnung aller Accounts als KI-verwaltet ist nicht vorgesehen.
-
-Bei einer direkten Nachfrage in einer Direktnachricht wird die festgelegte Transparenzantwort verwendet.
-
-Gesetzlich oder durch TikTok vorgeschriebene Kennzeichnungen bleiben davon unberührt.
-
-Insbesondere müssen die jeweils geltenden Kennzeichnungspflichten für KI-generierte oder synthetische Inhalte geprüft und eingehalten werden.
-
-Die konkreten Kennzeichnungsanforderungen müssen vor der Implementierung anhand der aktuellen Plattformregeln geprüft werden.
+Die gemeinsamen Regeln für Transparenz und Kennzeichnung stehen in Plattformhandbuch.md, Abschnitt 14. Für TikTok/Instagram sind die jeweils aktuellen Kennzeichnungspflichten für KI-generierte oder synthetische Inhalte vor der technischen Umsetzung anhand offizieller Vorgaben zu prüfen.
 
 14. Datenschutz und Sicherheit
 
-Für TikTok gelten die gemeinsamen Datenschutz- und Sicherheitsregeln des Netzwerks.
-
-Insbesondere:
-
-* personenbezogene Daten nur im erforderlichen Umfang speichern,
-* private Direktnachrichten ausschließlich an den Projektbetreiber weiterleiten,
-* keine unnötigen personenbezogenen Informationen aus Kommentaren dauerhaft archivieren,
-* Zugangsdaten und Tokens sicher speichern,
-* keine geheimen Zugangsdaten in Git oder öffentlichen Dokumenten ablegen,
-* Zugriffsrechte auf notwendige Funktionen begrenzen,
-* Sicherheitsvorfälle protokollieren und unverzüglich melden.
-
-Die gemeinsame Regel zur Aufbewahrung personenbezogener Kommentar- und Moderationsdaten beträgt grundsätzlich eine Woche. Gesetzlich erforderliche Aufbewahrungspflichten bleiben unberührt.
+Die verbindlichen Regeln zu Datenminimierung, Direktnachrichten, Kommentar- und Moderationsdaten, Aufbewahrung und Zugriff stehen im Betriebs-und-Sicherheitskonzept.md, Abschnitte 11–12. Technische Datenhaltung folgt Technische-Architektur.md. Dieses Modul ergänzt nur TikTok-spezifische API-Daten und Plattformgrenzen, sobald diese geprüft sind.
 
 15. TikTok-Not-Aus
 
@@ -515,42 +376,17 @@ Diese Punkte müssen vor der technischen Umsetzung geprüft und dokumentiert wer
 
 17. Aktueller Stand
 
-Status: Grundkonzept erstellt; TikTok-spezifische Detailplanung offen.
+Status: TikTok-Grundkonzept vorhanden; plattformspezifische Ausarbeitung und technische Prüfung offen. Gemeinsame redaktionelle und plattformübergreifende Regeln sind in den jeweiligen Hauptquellen festgelegt und werden hier nicht erneut aufgelistet.
 
-Aus dem bisherigen Netzwerkbeschluss übernommen sind:
+18. Weiteres Vorgehen
 
-* sechs eigenständige redaktionelle Identitäten,
-* plattformunabhängige redaktionelle Grundlage,
-* individuelle Plattformadaption,
-* Nutzung von Trends im Rahmen der jeweiligen Profile,
-* gemeinsame Veröffentlichungskoordination,
-* das Prinzip „Keine menschliche Nachahmung in Interaktion“,
-* maximal zwei eigene Antworten auf denselben externen Account unter demselben Beitrag,
-* standardisierte Antwort auf Direktnachrichten,
-* keine freiwillige allgemeine Kennzeichnung aller Accounts als KI-verwaltet,
-* Einhaltung verpflichtender Kennzeichnungspflichten,
-* offizielle Plattformfunktionen als technische Grenze,
-* gemeinsame Leistungsanalyse,
-* gemeinsame Hashtag-Systematik,
-* selektive Datenfreigabe,
-* plattformspezifischer Not-Aus.
-
-Noch nicht beschlossen oder technisch geprüft sind die konkreten TikTok-Funktionen, API-Berechtigungen und Veröffentlichungsabläufe.
-
-18. Nächste Arbeitsschritte
-
-1. Diese Datei als Plattformmodule/TikTok.md in Git übernehmen.
-2. Die aktuellen offiziellen TikTok-API-Dokumentationen prüfen.
-3. Die Voraussetzungen für automatisierte Veröffentlichungen klären.
-4. Kommentar- und DM-Funktionen auf ihre technische Verfügbarkeit prüfen.
-5. Die Accountstruktur und Rechtevergabe festlegen.
-6. Eine TikTok-Formatbibliothek für die sechs Identitäten entwickeln.
-7. Den technischen Adapter und seine Fehlerbehandlung entwerfen.
-8. Die Sicherheits- und Not-Aus-Funktionen in die technische Planung aufnehmen.
+Die aktuelle Dokumentationsarbeit besteht darin, dieses Modul mit den gemeinsamen Hauptquellen abzugleichen und nur plattformspezifische Aussagen zu behalten. Offizielle API-, Berechtigungs- und Veröffentlichungsfunktionen werden nach Abschluss des Konzepts geprüft.
 
 19. Änderungsprotokoll
 
 Version	Datum	Änderung
 1.0	04.11.2026	Erstfassung des TikTok-Plattformmoduls auf Basis der gemeinsamen Netzwerkregeln
+1.1	04.12.2026	Gemeinsame Profile und Regeln auf Hauptquellen zurückgeführt; veraltete Git-Aufgabe entfernt
+1.2	04.12.2026	Fehlereskalation auf die gemeinsame technische und betriebliche Regel zurückgeführt
 
 Ende des Plattformmoduls

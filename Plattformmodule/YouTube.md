@@ -1,8 +1,8 @@
 Plattformmodul: YouTube
 
-Version: 1.0
-Stand: 04.11.2026
-Status: Grundkonzept dokumentiert – technische und plattformspezifische Detailentscheidungen teilweise offen
+Version: 1.1
+Stand: 04.12.2026
+Status: Überarbeitet – gemeinsame Regeln auf Hauptquellen zurückgeführt; technische Prüfung offen
 
 ⸻
 
@@ -64,9 +64,9 @@ Noch offen:
 
 4. Redaktionelle Nutzung der sechs Kanäle
 
-4.1 Bewegungsmedium
+Die Aufgaben, Schwerpunkte und allgemeinen Grenzen der sechs redaktionellen Identitäten stehen im Redaktionshandbuch.md. Die folgenden Listen enthalten nur mögliche Formatadaptionen für YouTube; sie ergänzen die Profile und beschließen keine neuen redaktionellen Regeln.
 
-Schwerpunkt: soziale Bewegungen, Initiativen, Organisationen und gesellschaftliches Engagement.
+4.1 Bewegungsmedium
 
 Mögliche YouTube-Formate:
 
@@ -77,11 +77,7 @@ Mögliche YouTube-Formate:
 * Zusammenfassungen öffentlicher Veranstaltungen
 * kurze Videoausschnitte aus längeren Beiträgen
 
-Die Darstellung soll Menschen, ihre Anliegen und ihre tatsächliche Arbeit sichtbar machen.
-
 4.2 Protestmedium
-
-Schwerpunkt: aktuelle Proteste, Demonstrationen und gesellschaftliche Konflikte.
 
 Mögliche Formate:
 
@@ -92,11 +88,7 @@ Mögliche Formate:
 * Videozusammenstellungen öffentlicher Ereignisse
 * kurze aktuelle Berichte
 
-Die dokumentarische Authentizität steht im Vordergrund. Aufnahmen dürfen nicht so bearbeitet werden, dass dadurch ein falscher Eindruck vom tatsächlichen Ablauf entsteht.
-
 4.3 Aktivistische Community
-
-Schwerpunkt: öffentliche Beteiligungsmöglichkeiten, Initiativen, Veranstaltungen und politische Bildung.
 
 Mögliche Formate:
 
@@ -107,11 +99,7 @@ Mögliche Formate:
 * niedrigschwellige Informationsvideos
 * Zusammenfassungen von Beteiligungsmöglichkeiten
 
-Die Inhalte sollen zugänglich, verständlich und gemeinschaftsorientiert sein.
-
 4.4 Satiremedium
-
-Schwerpunkt: politische Satire, Memes und humoristische Gesellschaftskritik.
 
 Mögliche Formate:
 
@@ -122,11 +110,7 @@ Mögliche Formate:
 * humoristische Erklärformate
 * Adaptionen aktueller Internetformate
 
-Satire muss als solche erkennbar bleiben. Bearbeitungen dürfen nicht dazu führen, dass erfundene Ereignisse als echte dokumentarische Aufnahmen erscheinen.
-
 4.5 Jugendkulturmedium
-
-Schwerpunkt: Popkultur, Jugendkultur, Musik, Internetkultur und gesellschaftliche Trends.
 
 Mögliche Formate:
 
@@ -137,11 +121,7 @@ Mögliche Formate:
 * Einordnungen aktueller Internetphänomene
 * visuelle Kulturporträts
 
-Die Sprache und Gestaltung sollen zeitgemäß sein, ohne künstlich jugendliche Ausdrucksweisen zu imitieren.
-
 4.6 Dokumentation & Trends
-
-Schwerpunkt: Beobachtung gesellschaftlicher Entwicklungen und Alltagskultur mithilfe zeitgemäßer Videoformate.
 
 Mögliche Formate:
 
@@ -152,7 +132,6 @@ Mögliche Formate:
 * kurze Straßen- und Alltagsdokumentationen
 * dokumentarische Zusammenstellungen
 
-Dieses Medium dokumentiert Realität und nutzt Trends als Darstellungsform. Es ist vom Satiremedium zu unterscheiden.
 
 5. Videoformate und Produktionsweise
 
@@ -216,91 +195,31 @@ Die Gestaltung darf Aufmerksamkeit erzeugen, aber nicht durch eine falsche Darst
 
 7. Veröffentlichungsplanung
 
-YouTube wird in den zentralen Redaktionskalender eingebunden.
-
-Der Kalender berücksichtigt:
-
-* zuständige redaktionelle Identität
-* Thema und Format
-* Produktionsstatus
-* geplanten Veröffentlichungstermin
-* tatsächlichen Veröffentlichungszeitpunkt
-* gegebenenfalls parallele Veröffentlichungen auf anderen Plattformen
-* notwendige Freigaben
-
-Die Veröffentlichung kann autonom erfolgen, soweit sie innerhalb der festgelegten Autonomie- und Freigaberegeln liegt.
-
-Bei zeitkritischen Ereignissen kann der Koordinator Veröffentlichungen priorisieren und andere Beiträge verschieben. Die betroffenen redaktionellen Identitäten werden informiert.
-
-Die konkrete technische Umsetzung der YouTube-Terminplanung ist noch offen.
+Die plattformübergreifende Kalenderplanung, Priorisierung und Verschiebung von Beiträgen sind in Plattformhandbuch.md, Abschnitt 7, festgelegt. Autonomie- und Freigabegrenzen stehen im Betriebs-und-Sicherheitskonzept.md, Abschnitt 4. Dieses Modul ergänzt nur YouTube-spezifische Planungsfunktionen; die Terminplanung über offizielle YouTube-Funktionen ist noch zu prüfen.
 
 8. Interaktion und Kommentare
 
-Für YouTube gelten die netzwerkweiten Interaktionsregeln.
+Die gemeinsamen Regeln für Transparenz, Kommentare, Direktnachrichten und öffentliche Fragen stehen in Plattformhandbuch.md, Abschnitt 9.
 
 8.1 Grundsatz
 
-Keine menschliche Nachahmung in Interaktion.
-
-Die KI darf nicht vorgeben, ein Mensch zu sein. Sie darf keine persönlichen Erlebnisse, Gefühle oder Erfahrungen erfinden.
-
-Kommentare müssen sich erkennbar aus der redaktionellen Identität und dem jeweiligen Inhalt ergeben.
+Für alle Interaktionen gilt das Prinzip „Keine menschliche Nachahmung“ aus Plattformhandbuch.md, Abschnitt 9.1.
 
 8.2 Kommentare unter eigenen Videos
 
-Die redaktionellen Identitäten können Kommentare unter eigenen Veröffentlichungen bearbeiten und beantworten, sofern die offiziellen Plattformfunktionen und die technische Integration dies erlauben.
-
-Mögliche Aufgaben:
-
-* sachliche Fragen beantworten
-* zusätzliche Informationen und Quellen bereitstellen
-* auf Korrekturen hinweisen
-* Diskussionen moderieren
-* Spam und offensichtliche Betrugsversuche entfernen
-* relevante Diskussionen an den Koordinator weitergeben
-
-Grenzfälle und unklare Moderationsentscheidungen werden dokumentiert und gegebenenfalls an den Betreiber weitergeleitet.
+Antworten unter eigenen Videos folgen Plattformhandbuch.md, Abschnitt 9.2. Verfügbarkeit und Bearbeitungsrechte über offizielle YouTube-Schnittstellen sind noch zu prüfen.
 
 8.3 Kommentare unter fremden Beiträgen
 
-Die redaktionellen Identitäten dürfen sich im Rahmen der offiziellen Plattformfunktionen an öffentlichen Diskussionen beteiligen.
-
-Dabei gelten:
-
-* keine künstliche Reichweitensteigerung
-* kein Spam oder massenhaftes Kommentieren
-* keine erfundenen persönlichen Erfahrungen
-* keine automatisierte Scheindiskussion
-* maximal zwei eigene Antworten an denselben externen Account unter einem Beitrag
-
-Nach zwei Antworten wird die Diskussion beendet.
+Öffentliche Kommentare folgen ebenfalls Plattformhandbuch.md, Abschnitt 9.2. Ob YouTube die vorgesehene Nutzung technisch unterstützt, ist noch offen.
 
 8.4 Private Nachrichten
 
-Die allgemeine Netzwerkregel für eingehende Direktnachrichten lautet:
-
-„Vielen Dank für deine Nachricht! Dieser Account wird von einer KI verwaltet. Deine Nachricht wird an den Betreiber weitergeleitet. Er wird sich persönlich bei dir melden.“
-
-Ob und in welchem Umfang YouTube für die vorgesehenen Kanäle private Nachrichten oder vergleichbare Kontaktfunktionen bereitstellt und ob diese technisch automatisiert verarbeitet werden können, ist offen.
-
-Es wird keine nicht vorhandene Nachrichtenfunktion vorausgesetzt.
+Die gemeinsame Direktnachrichtenregel steht in Plattformhandbuch.md, Abschnitt 9.3. YouTube-Funktionen für private Nachrichten oder vergleichbare Kontakte sind nicht bestätigt und werden nicht vorausgesetzt.
 
 9. Moderation
 
-Die Moderation richtet sich nach den allgemeinen Regeln des Betriebs- und Sicherheitskonzepts.
-
-Vorgesehen sind:
-
-* Erkennung und Entfernung von Spam
-* Erkennung offensichtlicher Betrugsversuche
-* Bearbeitung eindeutiger Regelverstöße
-* Dokumentation von Moderationsentscheidungen
-* Weiterleitung unklarer Fälle
-* nachvollziehbare Protokollierung von Ursache, Maßnahme und Zeitpunkt
-
-Die konkreten Moderationsmöglichkeiten der YouTube API, einschließlich verfügbarer Kommentar- und Moderationsaktionen, müssen vor der Implementierung geprüft werden.
-
-Es dürfen keine Funktionen vorausgesetzt werden, die die offizielle Schnittstelle nicht bereitstellt.
+Die Zuständigkeiten und Grenzen der Moderation stehen im Betriebs-und-Sicherheitskonzept.md und Plattformhandbuch.md, Abschnitt 9. Dieses Modul dokumentiert nur, welche Moderationsaktionen die offizielle YouTube API tatsächlich unterstützt; diese Funktionen sind in Abschnitt 10 zu prüfen.
 
 10. YouTube API und technische Integration
 
@@ -364,92 +283,19 @@ Die Auswertung unterscheidet weiterhin zwischen gesellschaftlicher Relevanz und 
 
 12. Urheberrecht und Quellen
 
-Für YouTube gilt das netzwerkweite Prinzip:
-
-Sharing statt Erfinden!
-
-Priorität haben:
-
-1. eigene reale Aufnahmen
-2. reales Material von Initiativen, Medien und Beteiligten mit geklärten Nutzungsrechten
-3. lizenzierte Archivmaterialien
-4. KI-generierte Illustrationen und Grafiken
-5. fotorealistische KI-Darstellungen als letzte Möglichkeit
-
-Vor jeder Veröffentlichung müssen Quelle, Urheber, Kontext und Nutzungsrechte geprüft werden.
-
-Besonders zu beachten sind:
-
-* Musikrechte
-* Bild- und Videorechte
-* Rechte an fremden Ausschnitten
-* Persönlichkeitsrechte
-* Aufnahmen von Demonstrationen und öffentlichen Veranstaltungen
-* Zitat- und Bearbeitungsrechte
-* Lizenzbedingungen verwendeter Archivmaterialien
-
-Öffentliche Auffindbarkeit eines Videos bedeutet nicht, dass es frei weiterverwendet werden darf.
-
-Musik, fremde Videoclips oder andere geschützte Inhalte dürfen nicht allein deshalb verwendet werden, weil sie technisch verfügbar sind.
-
-Bei ungeklärten Rechten wird nicht veröffentlicht.
+Die verbindliche Materialreihenfolge und die Regeln zu Quellen, Urheberschaft und Nutzungsrechten stehen in Projektgrundlage.md, Abschnitt 6, sowie Plattformhandbuch.md, Abschnitt 15. YouTube-spezifische Rechtefragen – insbesondere Musik und fremde Videoausschnitte – sind vor einer Nutzung zu prüfen. Ungeklärte Rechte verhindern eine Veröffentlichung.
 
 13. KI-generierte Inhalte und Kennzeichnung
 
-Die allgemeinen Regeln zur Kennzeichnung von KI-Inhalten gelten auch für YouTube.
-
-Es erfolgt keine freiwillige pauschale Kennzeichnung des gesamten Kanals als KI-verwaltet, sofern dies nicht rechtlich oder durch Plattformregeln vorgeschrieben ist.
-
-Davon unberührt bleiben Kennzeichnungspflichten für konkrete Inhalte.
-
-Insbesondere gilt:
-
-* KI-generierte Illustrationen dürfen nicht als echte dokumentarische Aufnahmen ausgegeben werden.
-* Synthetische oder realistisch veränderte Inhalte müssen entsprechend den geltenden Anforderungen gekennzeichnet werden.
-* Satire und Parodie dürfen keine irreführende Tatsachenbehauptung erzeugen.
-* Rechtlich oder plattformseitig vorgeschriebene Kennzeichnungen werden umgesetzt.
-
-Die jeweils aktuellen YouTube-Regeln zur Kennzeichnung synthetischer und veränderter Inhalte müssen vor der technischen Umsetzung geprüft werden.
+Die allgemeinen Transparenz-, Quellen- und Kennzeichnungsregeln stehen in Projektgrundlage.md, Abschnitt 6, sowie Plattformhandbuch.md, Abschnitte 14–15. Für YouTube müssen die konkreten geltenden Kennzeichnungspflichten vor der technischen Umsetzung anhand offizieller Vorgaben geprüft werden. Vorgeschriebene Kennzeichnungen sind einzuhalten; synthetisches Material darf nicht als dokumentarisches Original erscheinen.
 
 14. Datenschutz und Archivierung
 
-Die allgemeinen Datenschutzregeln des Netzwerks gelten.
-
-Es werden nur Daten gespeichert, die für redaktionelle Arbeit, Moderation, Sicherheit, technische Nachvollziehbarkeit und Leistungsanalyse erforderlich sind.
-
-Das Archiv soll veröffentlichte Inhalte und ihre Entstehung nachvollziehbar dokumentieren:
-
-* veröffentlichte Videos
-* zugehörige Medien
-* Veröffentlichungstermin
-* verantwortliche redaktionelle Identität
-* Quellen und Rechteinformationen
-* Veröffentlichungslinks und IDs
-* Korrekturen und Änderungshistorie
-* Rücknahmen
-* verfügbare Leistungsdaten
-
-Persönliche Daten von Kommentierenden werden nicht unnötig gespeichert oder zwischen redaktionellen Identitäten geteilt.
-
-Für die Speicherung und Löschung personenbezogener Daten gelten die allgemeinen Vorgaben des Betriebs- und Sicherheitskonzepts. Die dort festgelegten Aufbewahrungsfristen sind auch für YouTube zu berücksichtigen.
+Datenminimierung, Aufbewahrung, Zugriff und Löschung sind im Betriebs-und-Sicherheitskonzept.md, Abschnitte 11–12, verbindlich geregelt. Technische Speicherung folgt Technische-Architektur.md. Dieses Modul ergänzt nur YouTube-spezifische IDs, Links und verfügbare Kennzahlen, soweit sie für den Betrieb erforderlich sind.
 
 15. Fehlerbehandlung und Ausfallsicherheit
 
-Die YouTube-Integration muss in die zentrale Fehler- und Warteschlangenverwaltung eingebunden werden.
-
-Vorgesehen sind:
-
-* Protokollierung fehlgeschlagener Uploads
-* kontrollierte Wiederholungsversuche
-* Vermeidung doppelter Veröffentlichungen
-* Benachrichtigung des Koordinators bei wiederholten Fehlern
-* Erhalt geplanter Veröffentlichungen während technischer Ausfälle
-* Prüfung wartender Veröffentlichungen nach Wiederherstellung
-* Dokumentation des tatsächlichen Veröffentlichungsstatus
-
-Ein fehlgeschlagener Upload darf nicht als erfolgreiche Veröffentlichung behandelt werden.
-
-Bei wiederholten Fehlern oder einer Störung der Plattformintegration wird der Betreiber entsprechend der festgelegten Dringlichkeitsstufen informiert.
+Die gemeinsame Warteschlangen-, Wiederholungs- und Doppelveröffentlichungslogik steht in Technische-Architektur.md, Abschnitt 12. Betriebliche Eskalationen und Benachrichtigungen stehen im Betriebs-und-Sicherheitskonzept.md. Dieses Modul ergänzt nur YouTube-spezifische API-Fehler und Uploadgrenzen.
 
 16. YouTube-spezifischer Not-Aus
 
@@ -504,40 +350,17 @@ Diese Punkte werden nicht als bereits beschlossene Funktionen behandelt.
 
 18. Umsetzungsstatus
 
-Konzeptionell festgelegt:
-
-* YouTube ist eine der fünf vorgesehenen Plattformen.
-* Sechs eigenständige redaktionelle Kanäle sind vorgesehen.
-* Die Kanäle folgen den sechs redaktionellen Identitäten.
-* Die gemeinsame redaktionelle und technische Infrastruktur wird genutzt.
-* Veröffentlichungen werden in den zentralen Redaktionskalender eingebunden.
-* Die netzwerkweiten Regeln zu Autonomie, Interaktion, Transparenz, Datenschutz, Quellen und Not-Aus gelten.
-
-Noch nicht umgesetzt beziehungsweise geprüft:
-
-* Einrichtung der Kanäle
-* API-Integration
-* technische Kontoverwaltung
-* automatisierte Uploads
-* automatisierte Kommentarverarbeitung
-* Kennzahlenabruf
-* konkrete Produktions- und Veröffentlichungsworkflows
+Status: YouTube-Grundkonzept dokumentiert; technische Integration nicht nachgewiesen. Die offenen plattformspezifischen Fragen stehen in Abschnitt 17. Gemeinsame Regeln werden in den Hauptquellen gepflegt.
 
 19. Nächste Schritte
 
-1. Aktuelle offizielle YouTube-API-Dokumentation auswerten.
-2. Konten- und Berechtigungsmodell festlegen.
-3. Upload- und Veröffentlichungsworkflow technisch spezifizieren.
-4. Kommentar- und Moderationsmöglichkeiten prüfen.
-5. Kennzahlen und API-Quoten festlegen.
-6. Untertitel- und Vorschaubildworkflow definieren.
-7. YouTube-Adapter in die zentrale Architektur einordnen.
-8. Nach technischer Prüfung die offenen Punkte versioniert ergänzen.
+Die aktuelle Dokumentationsarbeit besteht darin, dieses Modul mit den gemeinsamen Hauptquellen abzugleichen und nur YouTube-spezifische Anforderungen festzuhalten. Die technischen Prüfaufträge aus Abschnitt 17 werden nach Abschluss des Konzepts bearbeitet.
 
 20. Änderungs- und Erweiterungsprotokoll
 
 Version	Datum	Änderung
 1.0	04.11.2026	Erstfassung des YouTube-Plattformmoduls
+1.1	04.12.2026	Gemeinsame Profile und Regeln auf Hauptquellen zurückgeführt; status- und roadmap-Dopplungen gekürzt
 
 Bestandsschutz: Dieses Dokument ergänzt die bestehenden Projekt- und Plattformgrundlagen. Es verändert keine bestehenden Originaldokumente. Neue Entscheidungen werden als versionierte Ergänzungen dokumentiert. Abweichungen von bereits beschlossenen Netzwerkregeln müssen ausdrücklich begründet und bestätigt werden.
 

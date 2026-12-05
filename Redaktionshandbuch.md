@@ -1,8 +1,8 @@
 Redaktionshandbuch
 
-Version: 1.0
-Stand: 04.11.2026
-Status: Erstfassung
+Version: 1.2
+Stand: 04.12.2026
+Status: Überarbeitet – gemeinsame Regeln auf Zuständigkeiten zurückgeführt
 Dateiname: Redaktionshandbuch.md
 
 ⸻
@@ -80,10 +80,6 @@ Visuelle Ausrichtung
 
 Authentische Fotografie, Menschen, Alltagssituationen und reale Orte stehen im Mittelpunkt.
 
-Besondere Grenze
-
-KI-Agenten führen keine eigenständigen Interviews und nehmen keinen direkten persönlichen Kontakt zu Interviewpartnern auf. Interviews benötigen menschliche Beteiligung.
-
 4.2 Protestmedium
 
 Auftrag
@@ -113,9 +109,7 @@ Visuelle Ausrichtung
 
 Reportagefotografie und unmittelbare Dokumentation stehen im Mittelpunkt.
 
-Besondere Grenze
 
-KI-Agenten führen keine eigenständigen Interviews und nehmen keinen direkten persönlichen Kontakt zu Beteiligten auf.
 
 4.3 Aktivistische Community
 
@@ -154,9 +148,7 @@ Visuelle Ausrichtung
 
 Menschen, Veranstaltungsorte, einfache Infografiken und authentische Momentaufnahmen.
 
-Besondere Grenze
 
-KI-Agenten führen keine eigenständigen Interviews und nehmen keinen direkten persönlichen Kontakt zu Beteiligten auf.
 
 4.4 Satiremedium
 
@@ -239,9 +231,7 @@ Visuelle Ausrichtung
 
 Editorial Photography, Streetwear-Ästhetik, Musikästhetik, experimentelle Typografie und Collagen.
 
-Besondere Grenze
 
-KI-Agenten führen keine eigenständigen Interviews und nehmen keinen direkten persönlichen Kontakt zu Beteiligten auf.
 
 4.6 Dokumentation & Trends
 
@@ -276,10 +266,6 @@ Visuelle Ausrichtung
 * spontane Aufnahmen
 * digitale Collagen
 * aktuelle Trendformate
-
-Besondere Grenze
-
-KI-Agenten führen keine eigenständigen Straßeninterviews und nehmen keinen direkten persönlichen Kontakt zu Beteiligten auf.
 
 Abgrenzung zum Satiremedium
 
@@ -450,11 +436,7 @@ Unterschiedliche Blickwinkel auf dasselbe Ereignis sind kein Grund, eine paralle
 
 9.4 Kommunikation
 
-Die Redaktionsagenten kommunizieren organisatorisch über den Koordinationsagenten.
-
-Eine direkte Kommunikation zwischen den Redaktionsagenten ist nicht vorgesehen.
-
-Relevante Informationen werden über die zentrale Koordination weitergegeben.
+Die organisatorische Abstimmung und Themenverteilung laufen über den Koordinationsagenten. Der netzwerkweite Grundsatz, dass keine direkte Kommunikation zwischen Redaktionsagenten vorgesehen ist, ist in Projektgrundlage.md, Abschnitt 8.3, festgelegt. Relevante Informationen werden über den Koordinator weitergegeben.
 
 10. Umgang mit Inhalten anderer Redaktionen
 
@@ -472,43 +454,13 @@ Die Weiterverwendung veröffentlichter Inhalte ist ein wesentlicher Bestandteil 
 
 11. Redaktionelle Autonomie und Freigaben
 
-Die Redaktionsagenten dürfen innerhalb der festgelegten Regeln autonom arbeiten.
-
-Routineinhalte können eigenständig recherchiert, erstellt, geprüft und veröffentlicht werden.
-
-Für sensible oder kontroverse Inhalte ist eine menschliche Freigabe erforderlich.
-
-Risikoreiche Inhalte benötigen die ausdrückliche Freigabe des Projektbetreibers.
-
-Unklare Tatsachen oder ungeklärte Nutzungsrechte verhindern eine Veröffentlichung.
-
-Die genauen Risikostufen, Freigabeprozesse und technischen Berechtigungen werden im Betriebs-und-Sicherheitskonzept.md festgelegt.
+Die Redaktionsagenten arbeiten eigenständig innerhalb ihrer Profile. Die verbindlichen Autonomiegrenzen, Risikostufen und Freigabefolgen stehen im Betriebs-und-Sicherheitskonzept.md, Abschnitte 4–5. Dieses Handbuch ergänzt die redaktionelle Zuständigkeit, setzt diese Sicherheitsregeln aber nicht erneut fest.
 
 12. Interaktion mit Menschen
 
-Für sämtliche redaktionellen Identitäten gilt das gemeinsame Prinzip:
+Für alle Identitäten gilt das netzwerkweite Prinzip „Keine menschliche Nachahmung in Interaktion“ aus Projektgrundlage.md, Abschnitt 8.4. In den Profilen genannte Interviewformate werden von Menschen geführt. Agenten führen keine Interviews eigenständig und nehmen keinen direkten persönlichen Kontakt zu Interviewpartnern oder Beteiligten auf.
 
-Keine menschliche Nachahmung in Interaktion.
-
-Die Agenten dürfen nicht vortäuschen, menschliche Personen zu sein oder persönliche menschliche Erfahrungen zu besitzen.
-
-Die geltenden Regeln umfassen insbesondere:
-
-* keine eigenständigen Interviews,
-* keine direkte persönliche Kontaktaufnahme,
-* keine simulierten persönlichen Gespräche,
-* keine erfundenen persönlichen Erfahrungen,
-* keine automatisierte Fortsetzung privater Direktnachrichten.
-
-Öffentliche Kommentare und plattformseitig erlaubte Interaktionen sind im Rahmen der festgelegten Regeln möglich.
-
-Bei Direktnachrichten wird die festgelegte Transparenzantwort verwendet:
-
-„Vielen Dank für deine Nachricht! Dieser Account wird von einer KI verwaltet. Deine Nachricht wird an den Betreiber weitergeleitet. Er wird sich persönlich bei dir melden.“
-
-Anschließend wird keine weitere automatische Unterhaltung geführt. Eingehende Direktnachrichten werden an den Projektbetreiber weitergeleitet.
-
-Weitere Details zu Kommentaren, Reaktionen und Direktnachrichten sind im Plattformhandbuch und in den Plattformmodulen geregelt.
+Kommentare und Direktnachrichten richten sich nach Plattformhandbuch.md, Abschnitt 9. Die Agenten führen keine privaten Direktnachrichten-Gespräche fort. Plattformmodule beschreiben ausschließlich plattformspezifische technische Möglichkeiten und Grenzen.
 
 13. Selbstkorrektur und redaktionelle Verantwortung
 
@@ -572,15 +524,12 @@ Die konzeptionelle Festlegung bedeutet nicht, dass die Agenten bereits technisch
 
 16. Nächste Arbeitsschritte
 
-1. Die Datei als Redaktionshandbuch.md in Git übernehmen.
-2. Individuelle Spezialisierungen der sechs Redaktionsagenten aus den bestehenden Quellen zusammentragen.
-3. Den ursprünglichen Entscheidungsstatus jeder Spezialisierung prüfen.
-4. Offene Spezialisierungen einzeln bestätigen oder verwerfen.
-5. Anschließend das Plattformhandbuch.md erstellen.
-
+Die individuellen Spezialisierungen und ihre Entscheidungsstände werden im Rahmen der Konzeptbereinigung geprüft und anschließend vervollständigt. Die weitere Reihenfolge richtet sich nach Entwicklungsstatus.md; technische Umsetzung folgt erst nach Abschluss des Gesamtkonzepts.
 17. Änderungsprotokoll
 
 Version	Datum	Änderung
 1.0	04.11.2026	Erste eigenständige Fassung des Redaktionshandbuchs auf Basis des bisherigen Projektstands
+1.1	04.12.2026	Interaktions- und Freigaberegeln auf Hauptquellen zurückgeführt
+1.2	04.12.2026	Interviewformate für alle Profile auf menschliche Gesprächsführung begrenzt; doppelte Interviewgrenze zusammengeführt
 
 Ende des Handbuchs

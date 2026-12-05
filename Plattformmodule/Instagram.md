@@ -1,8 +1,8 @@
 Plattformmodul: Instagram
 
-Version: 1.0
-Stand: 04.11.2026
-Status: Grundkonzept; plattformspezifische Ausarbeitung und technische Prüfung offen
+Version: 1.2
+Stand: 04.12.2026
+Status: Überarbeitet – gemeinsame Regeln auf Hauptquellen zurückgeführt; technische Prüfung offen
 Dateipfad: Plattformmodule/Instagram.md
 
 ⸻
@@ -59,13 +59,7 @@ Die konkreten Accountnamen, Kontotypen und Einrichtungsschritte sind noch festzu
 
 4. Redaktionelle Nutzung
 
-Instagram dient als Veröffentlichungs- und Kommunikationsplattform für die sechs redaktionellen Identitäten.
-
-Die redaktionelle Grundlage eines Inhalts entsteht unabhängig von Instagram. Anschließend wird entschieden, ob und in welcher Form eine Veröffentlichung sinnvoll ist.
-
-Nicht jeder Inhalt muss auf Instagram erscheinen.
-
-Die Inhalte müssen zum jeweiligen redaktionellen Profil passen.
+Die Aufgaben, Schwerpunkte und allgemeinen Grenzen der sechs redaktionellen Identitäten stehen im Redaktionshandbuch.md. Die folgenden Listen enthalten nur mögliche Formatadaptionen für Instagram; sie ergänzen die Profile und beschließen keine neuen redaktionellen Regeln.
 
 4.1 Bewegungsmedium
 
@@ -78,8 +72,6 @@ Mögliche Formate:
 * visuelle Dokumentationen von Veranstaltungen,
 * Beiträge über soziale Bewegungen und Arbeitskämpfe.
 
-Authentisches Material und die Perspektiven der Beteiligten stehen im Mittelpunkt.
-
 4.2 Protestmedium
 
 Mögliche Formate:
@@ -90,8 +82,6 @@ Mögliche Formate:
 * kurze Ereigniszusammenfassungen,
 * dokumentarische Videos,
 * Informationen zu Protesten und gesellschaftlichen Konflikten.
-
-Die unmittelbare Dokumentation steht im Mittelpunkt.
 
 4.3 Aktivistische Community
 
@@ -104,8 +94,6 @@ Mögliche Formate:
 * Rückblicke auf gemeinschaftliche Aktivitäten,
 * Informationen zu öffentlichen Beteiligungsmöglichkeiten.
 
-Die Inhalte sollen zugänglich, verständlich und gemeinschaftsorientiert sein.
-
 4.4 Satiremedium
 
 Mögliche Formate:
@@ -116,8 +104,6 @@ Mögliche Formate:
 * Parodien,
 * kurze satirische Videos,
 * visuelle Kommentare zu aktuellen Ereignissen.
-
-Die satirische Aussage muss erkennbar bleiben. Satirische Darstellungen dürfen nicht unkenntlich als dokumentarische Tatsachenbehauptungen erscheinen.
 
 4.5 Jugendkulturmedium
 
@@ -130,8 +116,6 @@ Mögliche Formate:
 * Einordnung aktueller Internetkultur,
 * kulturelle Kurzformate.
 
-Die Inhalte sollen kreativ, neugierig und nah an aktuellen kulturellen Entwicklungen sein, ohne belehrend aufzutreten.
-
 4.6 Dokumentation & Trends
 
 Mögliche Formate:
@@ -143,9 +127,6 @@ Mögliche Formate:
 * Adaptionen aktueller Trendformate,
 * visuelle Beobachtungen gesellschaftlicher Entwicklungen.
 
-Die Darstellung soll authentisch, unmittelbar und beobachtend sein.
-
-Abgrenzung zum Satiremedium: Dokumentation & Trends dokumentiert Realität und nutzt Trends als Darstellungsform. Das Satiremedium erzeugt eigenständige satirische Inhalte.
 
 5. Medienproduktion und Plattformadaption
 
@@ -174,40 +155,11 @@ Die tatsächliche Automatisierbarkeit der jeweiligen Formate muss geprüft werde
 
 5.2 Formatadaption
 
-Vor einer Veröffentlichung müssen Inhalte an die technischen und gestalterischen Anforderungen von Instagram angepasst werden.
-
-Zu prüfen sind insbesondere:
-
-* Seitenverhältnis,
-* Auflösung,
-* Bild- und Videoformat,
-* Dateigröße,
-* Videolänge,
-* Bildrate,
-* Ton und Audio,
-* Untertitel,
-* Textgestaltung,
-* Beschreibungen,
-* Hashtags,
-* Verlinkungsmöglichkeiten.
-
-Die jeweils aktuellen technischen Grenzwerte müssen vor der Implementierung anhand der offiziellen Instagram-Dokumentation geprüft werden.
+Die allgemeinen Anforderungen an die Plattformadaption stehen in Plattformhandbuch.md, Abschnitt 5. Instagram-spezifische Grenzwerte für Bild- und Videoformate, Größe, Dauer, Ton, Untertitel, Texte und Verlinkungen sind anhand der offiziellen Dokumentation noch zu prüfen und werden erst danach als konkrete Vorgaben ergänzt.
 
 5.3 Materialverwendung
 
-Es gilt das gemeinsame Prinzip:
-
-Sharing statt Erfinden.
-
-Die bevorzugte Reihenfolge lautet:
-
-1. Eigene authentische Aufnahmen.
-2. Echtes Material anderer Urheber mit geklärten Nutzungsrechten.
-3. Geeignetes und lizenziertes Archivmaterial.
-4. KI-generierte Illustrationen und Grafiken.
-5. Fotorealistische KI-Darstellungen als letzte Möglichkeit.
-
-Synthetische oder illustrative Darstellungen dürfen nicht als echte dokumentarische Aufnahmen ausgegeben werden.
+Die verbindliche Materialreihenfolge und die Regeln zu Quellen, Urheberschaft und Nutzungsrechten stehen in Projektgrundlage.md, Abschnitt 6, sowie Plattformhandbuch.md, Abschnitt 15. Instagram-spezifische Rechtefragen, insbesondere zu Musik und Sounds, werden in Abschnitt 6 dieses Moduls festgehalten. Ungeklärte Rechte verhindern eine Veröffentlichung.
 
 6. Trends und Instagram-Kultur
 
@@ -247,85 +199,23 @@ Die konkreten Rechtebedingungen und Möglichkeiten zur automatisierten Verwendun
 
 7. Veröffentlichungsstrategie
 
-Instagram-Veröffentlichungen werden in den zentralen Redaktionskalender eingebunden.
-
-Die jeweilige Redaktion entscheidet über Inhalt und redaktionelle Perspektive.
-
-Der Koordinationsagent übernimmt die organisatorische Abstimmung und berücksichtigt:
-
-* geplante Veröffentlichungen,
-* aktuelle Ereignisse,
-* Dringlichkeit,
-* redaktionelle Überschneidungen,
-* Veröffentlichungen auf anderen Plattformen,
-* verfügbare Leistungsdaten.
-
-Dringende Ereignisse können reguläre Veröffentlichungen zeitlich verdrängen.
-
-Verschobene Beiträge sollen nach Möglichkeit erhalten bleiben und neu eingeplant werden.
-
-7.1 Automatisierte Veröffentlichung
-
-Eine automatisierte Veröffentlichung ist vorgesehen, sofern Instagram sie über offizielle und für das Projekt zugelassene Schnittstellen ermöglicht.
-
-Die konkreten Voraussetzungen, Berechtigungen und Einschränkungen müssen vor der Implementierung geprüft werden.
-
-Es werden keine inoffiziellen Clients oder nicht autorisierten Workarounds eingesetzt.
+Die gemeinsame Kalenderplanung, Priorisierung und Verschiebung von Beiträgen sind in Plattformhandbuch.md, Abschnitt 7, geregelt. Dieses Modul ergänzt nur Instagram-spezifische Planungsgrenzen; die technische Terminplanung ist noch zu prüfen.
 
 8. Interaktionen
 
-8.1 Grundprinzip
-
-Für Instagram gilt das netzwerkweite Prinzip:
-
-Keine menschliche Nachahmung in Interaktion.
-
-Die Agenten dürfen redaktionell Stellung beziehen, Informationen bereitstellen und sachlich auf öffentliche Diskussionen reagieren.
-
-Sie dürfen nicht vortäuschen, menschliche Personen zu sein oder persönliche menschliche Erfahrungen zu besitzen.
+Die netzwerkweiten Interaktionsregeln stehen in Plattformhandbuch.md, Abschnitt 9. Sie regeln Kommentare, Direktnachrichten, Transparenz, Quellen aus öffentlichen Diskussionen und den Schutz kommentierender Personen.
 
 8.2 Kommentare und Antworten
 
-Öffentliche Kommentare und Antworten sind im Rahmen der offiziell unterstützten Plattformfunktionen vorgesehen.
-
-Kommentare müssen:
-
-* zum jeweiligen redaktionellen Profil passen,
-* einen eigenen Informations- oder Diskussionswert besitzen,
-* nachvollziehbar und sachlich sein,
-* bei Tatsachenbehauptungen auf überprüfbaren Informationen beruhen.
-
-Es gilt die netzwerkweite Begrenzung:
-
-Maximal zwei eigene Antworten auf denselben externen Account unter demselben Beitrag.
-
-Danach wird die Diskussion nicht weitergeführt.
-
-Ob und in welchem Umfang Kommentare und Antworten automatisiert über offizielle Instagram-Schnittstellen möglich sind, ist noch zu prüfen.
+Die inhaltlichen Regeln und die Begrenzung auf zwei eigene Antworten sind in Plattformhandbuch.md, Abschnitt 9.2, festgelegt. Ob und in welchem Umfang Instagram diese Aktionen über offizielle Schnittstellen unterstützt, ist noch zu prüfen.
 
 8.3 Direktnachrichten
 
-Für eingehende Direktnachrichten gilt die gemeinsame Netzwerkregel.
-
-Es wird ausschließlich folgende standardisierte Antwort verwendet:
-
-„Vielen Dank für deine Nachricht! Dieser Account wird von einer KI verwaltet. Deine Nachricht wird an den Betreiber weitergeleitet. Er wird sich persönlich bei dir melden.“
-
-Danach findet keine weitere automatische Unterhaltung statt.
-
-Eingehende Direktnachrichten werden an den Projektbetreiber weitergeleitet. Dieser erhält eine sofortige Benachrichtigung.
-
-Die technische Möglichkeit und die erforderlichen Berechtigungen müssen geprüft werden.
+Die standardisierte Antwort, Weiterleitung und Grenze gegen automatische Privatgespräche stehen in Plattformhandbuch.md, Abschnitt 9.3. Verfügbarkeit und Berechtigungen bei Instagram sind noch zu prüfen; es wird keine nicht bestätigte Funktion vorausgesetzt.
 
 8.4 Öffentliche Kommentare als Themenquelle
 
-Öffentliche Fragen und Kommentare können neue redaktionelle Themen anregen.
-
-Die Redaktion darf das Thema eigenständig aufgreifen und recherchieren.
-
-Der ursprüngliche Kommentar darf nicht zitiert oder reproduziert werden, auch nicht in anonymisierter Form.
-
-Die Identität und persönliche Daten der kommentierenden Person dürfen nicht offengelegt werden.
+Die netzwerkweite Regel steht in Plattformhandbuch.md, Abschnitt 9.4. Instagram-spezifische technische Möglichkeiten werden erst nach Prüfung offizieller Funktionen ergänzt.
 
 9. Account- und Rechteverwaltung
 
@@ -378,13 +268,7 @@ Die redaktionelle Logik bleibt von der technischen Plattformanbindung getrennt.
 
 10.2 Fehlerbehandlung
 
-Fehlgeschlagene Veröffentlichungen müssen nachvollziehbar protokolliert werden.
-
-Wiederholungsversuche dürfen keine doppelten Veröffentlichungen erzeugen.
-
-Bei wiederholtem Scheitern wird der Koordinationsagent informiert.
-
-Die konkrete technische Umsetzung ist noch offen.
+Die gemeinsame technische Fehlerbehandlung steht in Technische-Architektur.md, Abschnitt 12. Kritische Ereignisse und Benachrichtigungen sind in Betriebs-und-Sicherheitskonzept.md, Abschnitt 10, geregelt. Dieses Modul ergänzt nur Instagram-spezifische API-Fehler und technische Besonderheiten.
 
 11. Leistungsanalyse
 
@@ -438,33 +322,11 @@ Hashtags sollen der thematischen Einordnung und Auffindbarkeit dienen und nicht 
 
 13. Transparenz und Kennzeichnung
 
-Für Instagram gelten die gemeinsamen Transparenzregeln des Netzwerks.
-
-Eine freiwillige allgemeine Kennzeichnung aller Accounts als KI-verwaltet ist nicht vorgesehen.
-
-Bei einer direkten Nachfrage in einer Direktnachricht wird die festgelegte Transparenzantwort verwendet.
-
-Gesetzlich oder durch Instagram vorgeschriebene Kennzeichnungen bleiben davon unberührt.
-
-Insbesondere müssen die jeweils geltenden Kennzeichnungspflichten für KI-generierte oder synthetische Inhalte geprüft und eingehalten werden.
-
-Die konkreten Anforderungen sind vor der Implementierung anhand der aktuellen Plattformregeln zu prüfen.
+Die gemeinsamen Regeln für Transparenz und Kennzeichnung stehen in Plattformhandbuch.md, Abschnitt 14. Für TikTok/Instagram sind die jeweils aktuellen Kennzeichnungspflichten für KI-generierte oder synthetische Inhalte vor der technischen Umsetzung anhand offizieller Vorgaben zu prüfen.
 
 14. Datenschutz und Sicherheit
 
-Für Instagram gelten die gemeinsamen Datenschutz- und Sicherheitsregeln des Netzwerks.
-
-Insbesondere:
-
-* personenbezogene Daten nur im erforderlichen Umfang speichern,
-* private Direktnachrichten ausschließlich an den Projektbetreiber weiterleiten,
-* keine unnötigen personenbezogenen Informationen aus Kommentaren dauerhaft archivieren,
-* Zugangsdaten und Tokens sicher speichern,
-* keine geheimen Zugangsdaten in Git oder öffentlichen Dokumenten ablegen,
-* Zugriffsrechte auf notwendige Funktionen begrenzen,
-* Sicherheitsvorfälle protokollieren und unverzüglich melden.
-
-Die gemeinsame Regel zur Aufbewahrung personenbezogener Kommentar- und Moderationsdaten beträgt grundsätzlich eine Woche. Gesetzlich erforderliche Aufbewahrungspflichten bleiben unberührt.
+Die verbindlichen Regeln zu Datenminimierung, Direktnachrichten, Kommentar- und Moderationsdaten, Aufbewahrung und Zugriff stehen im Betriebs-und-Sicherheitskonzept.md, Abschnitte 11–12. Technische Datenhaltung folgt Technische-Architektur.md. Dieses Modul ergänzt nur Instagram-spezifische API-Daten und Plattformgrenzen, sobald diese geprüft sind.
 
 15. Instagram-Not-Aus
 
@@ -529,43 +391,17 @@ Diese Punkte müssen vor der technischen Umsetzung geprüft und dokumentiert wer
 
 17. Aktueller Stand
 
-Status: Grundkonzept erstellt; Instagram-spezifische Detailplanung offen.
+Status: Instagram-Grundkonzept vorhanden; plattformspezifische Ausarbeitung und technische Prüfung offen. Gemeinsame redaktionelle und plattformübergreifende Regeln sind in den jeweiligen Hauptquellen festgelegt und werden hier nicht erneut aufgelistet.
 
-Aus den bisherigen Netzwerkentscheidungen übernommen sind:
+18. Weiteres Vorgehen
 
-* sechs eigenständige redaktionelle Identitäten,
-* plattformunabhängige redaktionelle Grundlage,
-* individuelle Plattformadaption,
-* Nutzung von Trends im Rahmen der jeweiligen Profile,
-* gemeinsame Veröffentlichungskoordination,
-* das Prinzip „Keine menschliche Nachahmung in Interaktion“,
-* maximal zwei eigene Antworten auf denselben externen Account unter demselben Beitrag,
-* standardisierte Antwort auf Direktnachrichten,
-* keine freiwillige allgemeine Kennzeichnung aller Accounts als KI-verwaltet,
-* Einhaltung verpflichtender Kennzeichnungspflichten,
-* Nutzung offizieller Plattformfunktionen,
-* gemeinsame Leistungsanalyse,
-* gemeinsame Hashtag-Systematik,
-* selektive Datenfreigabe,
-* plattformspezifischer Not-Aus.
-
-Die konkreten Instagram-Funktionen, API-Berechtigungen und Veröffentlichungsabläufe sind noch nicht abschließend geprüft.
-
-18. Nächste Arbeitsschritte
-
-1. Diese Datei als Plattformmodule/Instagram.md in Git übernehmen.
-2. Die aktuellen offiziellen Instagram-API-Dokumentationen prüfen.
-3. Die Voraussetzungen für automatisierte Veröffentlichungen klären.
-4. Bild-, Karussell-, Reel- und Story-Veröffentlichungen auf ihre technische Verfügbarkeit prüfen.
-5. Kommentar- und DM-Funktionen auf ihre technische Verfügbarkeit prüfen.
-6. Die Accountstruktur und Rechtevergabe festlegen.
-7. Eine Instagram-Formatbibliothek für die sechs Identitäten entwickeln.
-8. Den technischen Adapter und seine Fehlerbehandlung entwerfen.
-9. Die Sicherheits- und Not-Aus-Funktionen in die technische Planung aufnehmen.
+Die aktuelle Dokumentationsarbeit besteht darin, dieses Modul mit den gemeinsamen Hauptquellen abzugleichen und nur plattformspezifische Aussagen zu behalten. Offizielle API-, Berechtigungs- und Veröffentlichungsfunktionen werden nach Abschluss des Konzepts geprüft.
 
 19. Änderungsprotokoll
 
 Version	Datum	Änderung
 1.0	04.11.2026	Erstfassung des Instagram-Plattformmoduls auf Basis der gemeinsamen Netzwerkregeln
+1.1	04.12.2026	Gemeinsame Profile und Regeln auf Hauptquellen zurückgeführt; veraltete Git-Aufgabe entfernt
+1.2	04.12.2026	Fehlereskalation auf die gemeinsame technische und betriebliche Regel zurückgeführt
 
 Ende des Plattformmoduls

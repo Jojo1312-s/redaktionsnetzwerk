@@ -1,8 +1,8 @@
 Projektgrundlage
 
-Version: 1.0
-Stand: 04.11.2026
-Status: Erstfassung
+Version: 1.1
+Stand: 04.12.2026
+Status: Überarbeitet – Dokumentenstruktur und Projektstand aktualisiert
 Dateiname: Projektgrundlage.md
 
 ⸻
@@ -267,22 +267,19 @@ Die Handbücher enthalten jeweils:
 
 Die Handbücher sind thematisch eigenständig. Ein Handbuch darf nicht stillschweigend die Zuständigkeit eines anderen Handbuchs übernehmen.
 
-11.1 Vorgesehene Handbücher
+11.1 Bestehende Dokumentstruktur
 
-Die folgende Struktur ist der Arbeitsvorschlag für die Aufteilung:
+| Dokument | Zuständigkeit |
+|---|---|
+| Projektgrundlage.md | Projektziel, politische Grundlagen, gemeinsame Prinzipien und Netzwerkstruktur |
+| Redaktionshandbuch.md | Redaktionelle Identitäten, Aufgaben, Fähigkeiten und Zusammenarbeit |
+| Plattformhandbuch.md | Gemeinsame Plattformstrategie und Interaktionsregeln |
+| Technische-Architektur.md | Gemeinsame technische Infrastruktur, Datenhaltung und Schnittstellen |
+| Betriebs-und-Sicherheitskonzept.md | Administrative Kontrolle, Freigaben, Datenschutz, Betrieb und Not-Aus |
+| Entwicklungsstatus.md | Nachweisbarer Dokumentations- und Umsetzungsstand sowie offene Arbeiten |
+| Plattformmodule/Telegram.md, TikTok.md, Instagram.md, YouTube.md, Snapchat.md | Plattformbezogene Anforderungen, Formate und technische Besonderheiten |
 
-Handbuch	Zuständigkeit
-Projektgrundlage.md	Zweck, politische Grundlagen, Prinzipien und Netzwerkarchitektur
-Redaktionshandbuch.md	Sechs Identitäten, Profile, Fähigkeiten und redaktionelle Zusammenarbeit
-Plattformhandbuch.md	Gemeinsame plattformübergreifende Regeln und Strategie
-Technische-Architektur.md	Infrastruktur, Datenbank, Schnittstellen und Produktionssystem
-Betriebs-und-Sicherheitskonzept.md	Dashboard, Freigaben, Kontrolle, Sicherheit und Not-Aus
-Entwicklungsstatus.md	Entwicklungsstand, offene Entscheidungen und nächste Schritte
-Plattformmodule/Telegram.md	Telegram-spezifische Regeln und technische Umsetzung
-Plattformmodule/TikTok.md	TikTok-spezifische Regeln und technische Umsetzung
-Weitere Plattformmodule	Weitere angebundene Plattformen
-
-Diese Liste ist eine vorgesehene Struktur. Sie ist keine Aussage darüber, dass sämtliche Handbücher bereits erstellt oder technisch umgesetzt sind.
+Diese Dateien liegen im GitHub-Repository. Plattformmodule ergänzen die gemeinsamen Regeln und sind keine eigenständige Quelle für abweichende netzwerkweite Grundsätze.
 
 11.2 Abhängigkeiten zwischen Handbüchern
 
@@ -357,41 +354,27 @@ Es ersetzt weder die Git-Datei noch die nachvollziehbare Dokumentation im Handbu
 
 14. Aktueller Projektstand
 
-Projektphase: Konzeptions- und Planungsphase.
+Projektphase: Bereinigung und Fertigstellung des Konzepts vor der technischen Umsetzung.
 
-Das Projekt ist konzeptionell weit fortgeschritten. Die grundlegenden redaktionellen Identitäten, die zentrale Koordination und wesentliche Arbeits- und Sicherheitsregeln sind bereits beschrieben.
+Die Handbücher beschreiben Projektziele, redaktionelle Regeln, Plattformregeln, geplante Technik und Betriebsanforderungen. Ihre Beschreibung belegt keine technische Implementierung. Der aktuelle Dokumentations- und Umsetzungsstand wird in Entwicklungsstatus.md geführt.
 
-Das technische Gesamtsystem ist noch nicht produktiv umgesetzt.
-
-Die bisherige zentrale Datei Handoff.md enthält umfangreiche Projektinformationen und dient als Ausgangsquelle für die Aufteilung in eigenständige Handbücher.
-
-Die neue Handbuchstruktur ist noch aufzubauen.
-
-Die Erstellung eines Handbuchs bedeutet nicht, dass die darin beschriebenen Funktionen bereits technisch implementiert sind.
+Am 04.12.2026 hat der Projektbetreiber als Ziel bestätigt, das Konzept gemeinsam vollständig auszuarbeiten, damit danach ein Testlaunch vorbereitet und umgesetzt werden kann. Als Erfolgskriterien des Testlaunchs gelten eine funktionierende Interface-App zur Steuerung der KI-Agenten und Social-Media-Aktivität der Agenten. Diese Kriterien beschreiben das Ziel, nicht einen bereits erreichten Stand.
 
 15. Offene Punkte
 
-Folgende Punkte sind noch zu bearbeiten:
-
-* Die genaue Aufteilung der bisherigen Projektinformationen auf die einzelnen Handbücher.
-* Die Erstellung der einzelnen Handbuchdateien.
-* Die Prüfung der Abhängigkeiten zwischen den Handbüchern.
-* Die eindeutige Zuordnung bestehender Entscheidungen zu den jeweiligen Handbüchern.
-* Die nachvollziehbare Dokumentation des Entwicklungsstands.
-
-Technische und redaktionelle Detailfragen werden in den jeweils zuständigen Handbüchern behandelt.
+Offene Fragen werden in dem jeweils zuständigen Handbuch geführt und im Entwicklungsstatus zusammengefasst. Die Kriterien für den Abschluss des Gesamtkonzepts sind noch gemeinsam festzulegen. Widersprüche und Dopplungen zwischen bestehenden Handbüchern werden vor inhaltlichen Ergänzungen bereinigt.
 
 16. Nächste Arbeitsschritte
 
-1. Dieses Handbuch als Projektgrundlage.md in Git übernehmen.
-2. Anschließend das Redaktionshandbuch.md erstellen.
-3. Die bestehenden redaktionellen Profile und Zuständigkeiten vollständig und mit ihrem jeweiligen Entscheidungsstatus übertragen.
-4. Danach die weiteren Handbücher schrittweise erstellen.
-5. Die ursprüngliche Handoff.md als historische Ausgangsquelle erhalten.
+1. Bestehende Dokumente und Querverweise bereinigen; verbindliche Zuständigkeiten je Thema festlegen.
+2. Offene Konzeptfragen in den zuständigen Handbüchern Schritt für Schritt klären und dokumentieren.
+3. Gemeinsam überprüfbare Kriterien festlegen, wann das Konzept für die Umsetzung des Testlaunchs vollständig ist.
+4. Erst danach die technische Umsetzung planen und beginnen.
 
 17. Änderungsprotokoll
 
 Version	Datum	Änderung
 1.0	04.11.2026	Erste eigenständige Fassung der Projektgrundlage auf Basis des bisherigen Projektstands
+1.1	04.12.2026	Dokumentstruktur, Projektstand und Arbeitsreihenfolge an den bestätigten Repo- und Projektstand angepasst
 
 Ende des Handbuchs

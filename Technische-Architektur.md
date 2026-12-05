@@ -1,8 +1,8 @@
 Technische Architektur
 
-Version: 1.0
-Stand: 04.11.2026
-Status: Erstfassung
+Version: 1.2
+Stand: 04.12.2026
+Status: Überarbeitet – gemeinsame technische und betriebliche Zuständigkeiten getrennt
 Dateiname: Technische-Architektur.md
 
 ⸻
@@ -342,7 +342,7 @@ Das Archiv muss die Wiederverwendung bereits veröffentlichter Inhalte ermöglic
 
 Dabei müssen Quellen und ursprüngliche Urheberschaft erhalten bleiben.
 
-Unveröffentlichte Entwürfe werden nicht automatisch zentral gespeichert. Sie verbleiben grundsätzlich in den privaten redaktionellen Arbeitsbereichen.
+Unveröffentlichte Entwürfe verbleiben grundsätzlich in privaten redaktionellen Arbeitsbereichen. Die zugehörigen gemeinsamen Zugriffs- und Datenschutzregeln stehen im Betriebs-und-Sicherheitskonzept.md.
 
 Die konkrete technische Trennung zwischen Datenbank, Dateispeicher und Medienarchiv ist noch auszuarbeiten.
 
@@ -397,7 +397,7 @@ Nach einer Wiederherstellung müssen offene Aufgaben kontrolliert weiterverarbei
 
 Fehlgeschlagene Aufgaben sollen nach definierten Regeln erneut versucht werden können.
 
-Bei wiederholtem Scheitern wird der Koordinationsagent informiert.
+Allgemeine Eskalations- und Benachrichtigungsstufen sind im Betriebs-und-Sicherheitskonzept.md festgelegt; Plattformadapter ergänzen nur technische Besonderheiten.
 
 Fehler und Wiederholungsversuche müssen protokolliert werden.
 
@@ -486,34 +486,15 @@ Die Sicherheitsarchitektur und die Verfahren zur Erneuerung und Sperrung komprom
 
 17. Budget und Ressourcen
 
-Das geplante monatliche Gesamtbudget beträgt zunächst 40 Euro.
+Der monatliche Budgetrahmen und seine vorläufige Aufteilung sind verbindlich im Betriebs-und-Sicherheitskonzept.md, Abschnitt 16, festgehalten.
 
-Die bisherige vorläufige Aufteilung lautet:
-
-Bereich	Monatliches Budget
-Cloudhosting und Backups	15 €
-OpenAI API	20 €
-Reserve	5 €
-Gesamt	40 €
-
-Diese Aufteilung ist ein Planungsansatz und keine Garantie, dass die vollständige Architektur damit betrieben werden kann.
-
-Das Budget ist für das geplante Gesamtsystem sehr knapp.
-
-Insbesondere Medienproduktion, parallele Agentenprozesse und umfangreiche KI-Recherche können die verfügbaren Ressourcen überschreiten.
+Die technische Architektur bewertet, ob dieser Budgetrahmen für die vorgesehenen Funktionen ausreicht. Das Budget ist für das geplante Gesamtsystem sehr knapp. Insbesondere Medienproduktion, parallele Agentenprozesse und umfangreiche KI-Recherche können die verfügbaren Ressourcen überschreiten.
 
 17.1 Budgetgrenzen
 
 Für den Betrieb sind folgende Schwellenwerte vorgesehen:
 
-Verbrauch	Vorgesehene Reaktion
-70 %	Warnung
-90 %	Kritische Warnung und Einschränkung kostenintensiver Prozesse
-100 %	Stopp neuer kostenintensiver Produktionsaufträge
-
-Wartung, Datensicherung und sicherheitsrelevante Grundfunktionen sollen nach Möglichkeit weiterlaufen.
-
-Die technische Umsetzung der Budgetüberwachung wird im Betriebs- und Sicherheitskonzept festgelegt.
+Budgetschwellen und die betrieblichen Reaktionen darauf sind im Betriebs-und-Sicherheitskonzept.md, Abschnitt 16, festgelegt. Dieser Abschnitt beschreibt nur die technische Überwachung; ihre konkrete Implementierung ist noch offen.
 
 18. Skalierbarkeit und Entwicklungsphasen
 
@@ -549,42 +530,20 @@ Diese Punkte müssen vor beziehungsweise während der Implementierung technisch 
 
 20. Aktueller Stand
 
-Status: Technische Zielarchitektur konzeptionell beschrieben.
-
-Bereits in der bisherigen Planung vorgesehen beziehungsweise festgelegt sind:
-
-* gemeinsame Infrastruktur für sieben Agenten,
-* sechs eigenständige Redaktionsagenten,
-* ein zentraler Koordinationsagent,
-* DigitalOcean als Hosting-Anbieter,
-* ein monatliches Gesamtbudget von 40 Euro,
-* PostgreSQL als vorgesehene zentrale Datenbank,
-* n8n als vorgesehenes Automatisierungswerkzeug,
-* Python als zentrale Programmiersprache,
-* Docker als vorgesehene Containerlösung,
-* zentrale Medienproduktion,
-* FFmpeg, Whisper, Pillow, SVG und ImageMagick als vorgesehene Werkzeuge,
-* OpenAI API für KI-gestützte Prozesse,
-* gemeinsame Wissensbasis und Recherchearchiv,
-* selektive gemeinsame und private Datenbereiche,
-* dauerhafte Aufgabenverarbeitung,
-* Wiederholungsversuche und Schutz vor doppelter Ausführung.
-
-Die konkrete Implementierung ist noch nicht abgeschlossen.
-
-Die genannten Werkzeuge und technischen Komponenten müssen vor ihrer endgültigen Einführung auf Kompatibilität, Kosten und tatsächliche Anforderungen geprüft werden.
+Status: Geplante technische Zielarchitektur ist dokumentiert; eine technische Implementierung ist nicht nachgewiesen. Die Architekturentscheidungen und ihr jeweiliger Prüfstand sind in den Abschnitten 5–19 dieses Handbuchs beschrieben. Der repoweite Status steht in Entwicklungsstatus.md.
 
 21. Nächste Arbeitsschritte
 
-1. Diese Datei als Technische-Architektur.md in Git übernehmen.
-2. Anschließend das Betriebs-und-Sicherheitskonzept.md erstellen.
-3. Danach den Entwicklungsstatus und die technische Umsetzungsreihenfolge dokumentieren.
-4. Vor der Implementierung die offenen Architekturentscheidungen einzeln prüfen.
-5. Die technische Umsetzung schrittweise und innerhalb des verfügbaren Budgets planen.
+1. Die bestehende Konzeptdokumentation bereinigen und gemeinsam geltende Regeln auf ihre Hauptquellen zurückführen.
+2. Verbleibende konzeptionelle Architekturfragen in diesem Handbuch klären, soweit sie für ein vollständiges Konzept erforderlich sind.
+3. Gemeinsam überprüfbare Kriterien für den Konzeptabschluss festlegen.
+4. Erst nach Konzeptabschluss die technische Umsetzungsreihenfolge und Implementierung konkret planen.
 
 22. Änderungsprotokoll
 
 Version	Datum	Änderung
 1.0	04.11.2026	Erste eigenständige Fassung der technischen Architektur auf Basis des bisherigen Projektstands
+1.1	04.12.2026	Technische Regeln von Betriebsregeln abgegrenzt; veraltete nächste Schritte ersetzt
+1.2	04.12.2026	Budgetaufteilung auf das Betriebs- und Sicherheitskonzept als maßgebliche Quelle zurückgeführt
 
 Ende des Handbuchs
